@@ -385,6 +385,89 @@
   "updatedAt": "2026-11-27T15:36:50.780Z"
  },
  {
+  "id": "3Uy4ynlfyu2FD6VXUgGO",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:47:55.863Z",
+  "etapes": [
+   "Préchauffer le four à 200°C.",
+   "Faire cuire le riz à sushi selon les instructions du paquet, assaisonner avec un peu de vinaigre de riz et laisser refroidir.",
+   "Vaporiser un moule à muffins avec de l'huile d'olive.",
+   "Dans chaque emplacement du moule, placer une cuillère à soupe bien remplie de riz.",
+   "Utiliser une petite tasse à espresso pour presser le riz en forme de cupule.",
+   "Mettre le moule au four et laisser cuire pendant 30 minutes ou jusqu'à ce que le riz soit croustillant.",
+   "Émietter le thon et le mélanger avec la mayonnaise maison et la mayonnaise sriracha.",
+   "Remplir les cups de riz croustillants avec le mélange de thon, puis ajouter le concombre haché et la ciboulette."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "riz à sushi",
+    "texte": "240 g de riz à sushi",
+    "unite": "g",
+    "valeur": 240
+   },
+   {
+    "reste": "thon de qualité",
+    "texte": "200 g de thon de qualité",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "mayonnaise maison",
+    "texte": "15 ml de mayonnaise maison",
+    "unite": "ml",
+    "valeur": 15
+   },
+   {
+    "reste": "mayonnaise sriracha (mayonnaise + sriracha)",
+    "texte": "15 ml de mayonnaise sriracha (mayonnaise + sriracha)",
+    "unite": "ml",
+    "valeur": 15
+   },
+   {
+    "reste": "concombre",
+    "texte": "0,5 concombre",
+    "unite": null,
+    "valeur": 0.5
+   },
+   {
+    "reste": "ciboulette",
+    "texte": "ciboulette",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "huile d'olive",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "vinaigre de riz",
+    "texte": "2 c. à soupe de vinaigre de riz",
+    "unite": "c. à soupe",
+    "valeur": 2
+   }
+  ],
+  "mc": [
+   "Préchauffer le four à 200 °C. Mettre 1 L d'eau dans le bol, le riz rincé dans le panier et cuire <b>15 min / 100 °C / vitesse 4</b>. Assaisonner avec le vinaigre de riz et laisser tiédir.",
+   "Former les cups de riz dans un moule à muffins huilé et les cuire au four comme dans la version classique.",
+   "Garniture : couper le thon en petits dés et le mélanger avec les deux mayonnaises.",
+   "Garnir les cups, ajouter le concombre en dés et la ciboulette."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/3Uy4ynlfyu2FD6VXUgGO-3f608e31.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-122",
+  "temps": "40 min",
+  "titre": "Cups de riz croustillants au thon épicé",
+  "updatedAt": "2026-12-01T11:47:55.863Z"
+ },
+ {
   "id": "4JjYONPBMnBghXtfLe8I",
   "cat": "apero",
   "createdAt": "2026-12-01T11:37:22.972Z",
