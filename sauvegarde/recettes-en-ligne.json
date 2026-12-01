@@ -3392,7 +3392,8 @@
   "cat": "sauce",
   "createdAt": "2026-12-01T11:57:09.579Z",
   "etapes": [
-   "Dans un bol ou un pot avec couvercle, verser la moutarde, le vinaigre, le sel et le poivre.",
+   "Couper l'échalote en petits cubes",
+   "Dans un bol ou un pot avec couvercle, l'échalote, verser la moutarde, le vinaigre, le sel et le poivre.",
    "Mélanger ou fouetter jusqu'à obtenir une texture homogène.",
    "Ajouter l'huile d'olive petit à petit en fouettant (ou en secouant le pot fermé) jusqu'à ce que la vinaigrette soit bien émulsionnée.",
    "Goûter et rectifier l'assaisonnement si besoin.",
@@ -3429,6 +3430,12 @@
     "texte": "1 pincée de poivre",
     "unite": "pincée",
     "valeur": 1
+   },
+   {
+    "reste": "échalotes",
+    "texte": "1 échalotes",
+    "unite": null,
+    "valeur": 1
    }
   ],
   "mc": [
@@ -3445,7 +3452,7 @@
   "replacesStaticId": "static-375",
   "temps": "5 min",
   "titre": "Vinaigrette maison à la moutarde",
-  "updatedAt": "2026-12-01T11:57:09.579Z"
+  "updatedAt": "2026-12-01T11:58:43.260Z"
  },
  {
   "id": "DneyAfu4Fr0hRTrYotEz",
