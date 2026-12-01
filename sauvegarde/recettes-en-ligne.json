@@ -132,6 +132,58 @@
   "updatedAt": "2026-11-28T08:19:18.065Z"
  },
  {
+  "id": "1lLwm1RYuvU1YoX9ZfKv",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:36:46.288Z",
+  "etapes": [
+   "Laver les tomates Roma sous l'eau froide et les couper en petits dés.",
+   "Émietter le fromage de chèvre dans un bol.",
+   "Préchauffer le four à 200°C.",
+   "Couper le pain ciabatta en tranches d'environ 1 cm d'épaisseur.",
+   "Disposer les tranches de pain sur une plaque de cuisson et les faire griller au four pendant 5 à 7 minutes.",
+   "Dans un bol, mélanger les dés de tomates avec le fromage de chèvre émietté.",
+   "Répartir le mélange de tomates et fromage de chèvre sur les tranches de pain grillé.",
+   "Servir immédiatement."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "tomates Roma",
+    "texte": "4 tomates Roma",
+    "unite": null,
+    "valeur": 4
+   },
+   {
+    "reste": "fromage de chèvre frais",
+    "texte": "200 g de fromage de chèvre frais",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "pain ciabatta maison",
+    "texte": "1 pain ciabatta maison",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre les tomates coupées en quatre dans le bol. Hacher <b>3 s / vitesse 4</b> (petits dés).",
+   "Ajouter le chèvre émietté et mélanger <b>8 s / sens inverse / vitesse 2</b>.",
+   "Griller les tranches de pain 5 à 7 minutes au four à 200 °C, les garnir et servir aussitôt."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/1lLwm1RYuvU1YoX9ZfKv-63db82b3.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-50",
+  "temps": "20 min",
+  "titre": "Bruschetta tomates et chèvre frais grillée",
+  "updatedAt": "2026-12-01T11:36:46.288Z"
+ },
+ {
   "id": "3EQToDXnIytzNZgfgrTx",
   "cat": "base-culinaire",
   "createdAt": "2026-11-27T15:36:50.780Z",
