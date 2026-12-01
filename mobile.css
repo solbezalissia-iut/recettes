@@ -177,7 +177,8 @@ button, a, .recipe-card, .tab-btn { -webkit-tap-highlight-color: transparent; }
 
   /* Fiche recette : plein écran, comme une page */
   .modal-overlay { padding: 0 !important; align-items: stretch !important; }
-  .modal-overlay > .modal { border-radius: 0 !important; margin: 0 !important; min-height: 100%; max-width: none; }
+  .modal-overlay > .modal { border-radius: 0 !important; margin: 0 !important; min-height: 100%; max-width: none; align-self: flex-start; }
+  /* align-self : la fiche prend la hauteur de son contenu (sinon elle est coupée à la hauteur de l'écran et on ne voit pas les étapes) */
   .modal-photo-wrap { height: 230px !important; }
   .modal-body { padding: 1.3rem 1.1rem 6rem !important; gap: 1.4rem !important; }
   .ing-list li, .steps-list li { font-size: 0.95rem !important; }
