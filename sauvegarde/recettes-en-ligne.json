@@ -3976,14 +3976,14 @@
   "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
   "ownerName": "Alissia Solbez",
   "personnes": "4",
-  "photo": "photos/site/en-ligne/fdAlANZjtYNKY2HHW8uG-3b9aeae0.png",
+  "photo": "photos/site/en-ligne/fdAlANZjtYNKY2HHW8uG-67dd5acc.png",
   "photoDetouree": true,
   "portion": "",
   "presentation": "free",
   "replacesStaticId": "static-112",
   "temps": "25 min",
   "titre": "Crispy Ficello - Bâtons fromagers croustillants",
-  "updatedAt": "2026-12-01T11:45:02.574Z"
+  "updatedAt": "2026-12-01T11:45:38.941Z"
  },
  {
   "id": "fO8Hh1xbU6RmTXhfxrU6",
@@ -12182,6 +12182,114 @@
   "updatedAt": "2026-11-27T14:30:57.284Z"
  },
  {
+  "id": "YoTxj8guwZaJGbYUWdnQ",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:46:48.537Z",
+  "etapes": [
+   "Émincer l'oignon et le faire suer rapidement dans une casserole avec la moitié du beurre à feu vif jusqu'à ce qu'il devienne translucide.",
+   "Ajouter la farine d'un seul coup et mélanger vivement pour former un roux ; laisser cuire 1 à 2 minutes sans coloration.",
+   "Verser le lait petit à petit en fouettant pour éviter les grumeaux ; poursuivre la cuisson à feu moyen en remuant jusqu'à épaississement de la béchamel.",
+   "Ajouter le reste du beurre dans la béchamel chaude, puis incorporer le jambon coupé en petits morceaux ; assaisonner avec le sel, le poivre, la muscade et le piment d'Espelette.",
+   "Laisser l'appareil refroidir légèrement jusqu'à consistance malléable, puis incorporer les œufs légèrement battus pour lier la préparation.",
+   "Transférer l'appareil dans une poche à douille ou former des cylindres avec deux cuillères, puis les rouler dans la chapelure dorée.",
+   "Chauffer l'huile neutre en friture à 170-180°C et plonger les croquetas jusqu'à coloration dorée et croustillante.",
+   "Égoutter sur du papier absorbant et servir chaud avec une sauce ou en tapas."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "oignon",
+    "texte": "1 oignon",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "jambon Serrano",
+    "texte": "200 g de jambon Serrano",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "beurre",
+    "texte": "100 g de beurre",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "farine",
+    "texte": "100 g de farine",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "lait",
+    "texte": "1000 ml de lait",
+    "unite": "ml",
+    "valeur": 1000
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "poivre",
+    "texte": "1 pincée de poivre",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "muscade",
+    "texte": "1 pincée de muscade",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "piment d'Espelette",
+    "texte": "1 pincée de piment d'Espelette",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "œufs",
+    "texte": "2 œufs",
+    "unite": null,
+    "valeur": 2
+   },
+   {
+    "reste": "chapelure dorée",
+    "texte": "200 g de chapelure dorée",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "huile neutre (friture)",
+    "texte": "1 L d'huile neutre (friture)",
+    "unite": "L",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre l'oignon dans le bol, hacher <b>4 s / vitesse 5</b>. Ajouter 50 g de beurre et rissoler <b>3 min / 120 °C / vitesse 1</b>.",
+   "Ajouter le jambon et hacher <b>3 s / vitesse 5</b>.",
+   "Ajouter le reste du beurre, la farine, le lait, sel, poivre, muscade et piment. Cuire <b>12 min / 90 °C / vitesse 4</b>, jusqu'à une béchamel très épaisse.",
+   "Verser dans un plat, filmer au contact et réfrigérer au moins 4 heures.",
+   "Former les croquetas, les paner (œuf battu puis chapelure) et les frire comme dans la version classique."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "6",
+  "photo": "photos/site/en-ligne/YoTxj8guwZaJGbYUWdnQ-7d00cd81.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-115",
+  "temps": "40 min",
+  "titre": "Croquetas de jambón à la béchamel",
+  "updatedAt": "2026-12-01T11:46:48.537Z"
+ },
+ {
   "id": "z5UsOlTlXqWwbS2X8ewW",
   "cat": "dessert",
   "createdAt": "2026-11-28T09:04:23.831Z",
@@ -12560,6 +12668,73 @@
   "temps": "3 h (dont pousses)",
   "titre": "Boules briochées farcies jambon, moutarde et gruyère",
   "updatedAt": "2026-11-28T09:21:38.275Z"
+ },
+ {
+  "id": "zKg9y2ctYDaeJGRFDn2j",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:46:15.878Z",
+  "etapes": [
+   "Couper les croissants en deux dans le sens de la largeur sans les séparer complètement.",
+   "Émietter ou émulsionner le chèvre frais pour faciliter la répartition.",
+   "Tartiner généreusement l'intérieur des croissants avec le chèvre frais.",
+   "Arroser les faces intérieures de miel, puis ajouter un filet d'huile d'olive sur le chèvre.",
+   "Saupoudrer légèrement de poivre et de sel.",
+   "Refermer les croissants et les faire revenir brièvement à la poêle chaude ou au four préchauffé à 190°C pendant environ 7 à 10 minutes, jusqu'à ce que le chèvre fonde et que les croissants soient légèrement dorés.",
+   "Servir chaud, éventuellement avec une goutte supplémentaire de miel sur le dessus."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "croissants",
+    "texte": "4 croissants",
+    "unite": null,
+    "valeur": 4
+   },
+   {
+    "reste": "fromage de chèvre frais",
+    "texte": "100 g de fromage de chèvre frais",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "miel",
+    "texte": "2 c. à soupe de miel",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "1 c. à soupe d'huile d'olive",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "poivre noir",
+    "texte": "1 pincée de poivre noir",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Pas besoin du Monsieur Cuisine pour cette recette : suivre la version classique (garniture et passage à la poêle ou au four)."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/zKg9y2ctYDaeJGRFDn2j-110d6cf5.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-113",
+  "temps": "20 min",
+  "titre": "Croissant chèvre miel",
+  "updatedAt": "2026-12-01T11:46:15.878Z"
  },
  {
   "id": "zNbKdz9rd2A6xkq1APGq",
