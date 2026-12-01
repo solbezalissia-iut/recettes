@@ -174,6 +174,100 @@
   "updatedAt": "2026-11-28T08:19:18.065Z"
  },
  {
+  "id": "0mRd8ZHgPqAHo1Dj4kUg",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:44:32.710Z",
+  "etapes": [
+   "Couper la mozzarella en bâtonnets de largeur similaire à celle des bâtonnets à corndog et les placer au congélateur pendant 15 minutes pour éviter que le fromage fonde durant la cuisson.",
+   "Préparer la pâte: dans un saladier, mélanger la farine, la maïzena, la levure chimique et le sel.",
+   "Ajouter l'œuf et le lait progressivement tout en fouettant jusqu'à obtention d'une pâte lisse et épaisse qui colle légèrement au fouet.",
+   "Chauffer l'huile dans une friteuse ou une grande casserole à 170°C.",
+   "Enfiler chaque bâtonnet de mozzarella congelé dans un support ou une baguette, puis tremper généreusement dans la pâte pour bien l'enrober.",
+   "Plonger les corndogs dans l'huile chaude et maintenir une cuisson dorée pendant environ 2 à 3 minutes, jusqu'à ce que la pâte soit bien croustillante.",
+   "Sortir les corndogs et les égoutter sur du papier absorbant. Répéter l'opération avec les autres bâtonnets.",
+   "Servir chaud accompagné de la sauce choisie et saupoudrer éventuellement d'un peu de sel."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "sauce andalouse ou sauce barbecue légère",
+    "texte": "1 cl de sauce andalouse ou sauce barbecue légère",
+    "unite": "cl",
+    "valeur": 1
+   },
+   {
+    "reste": "fromage mozzarella",
+    "texte": "150 g de fromage mozzarella",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "farine",
+    "texte": "120 g de farine",
+    "unite": "g",
+    "valeur": 120
+   },
+   {
+    "reste": "maïzena",
+    "texte": "40 g de maïzena",
+    "unite": "g",
+    "valeur": 40
+   },
+   {
+    "reste": "levure chimique",
+    "texte": "1,5 c. à café de levure chimique",
+    "unite": "c. à café",
+    "valeur": 1.5
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "œuf",
+    "texte": "1 œuf",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "lait",
+    "texte": "180 ml de lait",
+    "unite": "ml",
+    "valeur": 180
+   },
+   {
+    "reste": "huile végétale",
+    "texte": "1 L d'huile végétale",
+    "unite": "L",
+    "valeur": 1
+   },
+   {
+    "reste": "bâtonnets à corndog",
+    "texte": "6 bâtonnets à corndog",
+    "unite": null,
+    "valeur": 6
+   }
+  ],
+  "mc": [
+   "Couper la mozzarella en bâtonnets, les piquer et les congeler 15 minutes.",
+   "Mettre la farine, la maïzena, la levure, le sel, l'œuf et le lait dans le bol. Mélanger <b>20 s / vitesse 4</b> jusqu'à une pâte épaisse.",
+   "Verser la pâte dans un grand verre, y tremper les bâtonnets et les frire comme dans la version classique."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "6",
+  "photo": "photos/site/en-ligne/0mRd8ZHgPqAHo1Dj4kUg-d72aba69.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-99",
+  "temps": "30 min",
+  "titre": "Corndogs à la mozzarella",
+  "updatedAt": "2026-12-01T11:44:32.710Z"
+ },
+ {
   "id": "1lLwm1RYuvU1YoX9ZfKv",
   "cat": "apero",
   "createdAt": "2026-12-01T11:36:46.288Z",
@@ -3797,6 +3891,99 @@
     "temps": "40 min"
    }
   ]
+ },
+ {
+  "id": "fdAlANZjtYNKY2HHW8uG",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:45:02.574Z",
+  "etapes": [
+   "Couper les bâtonnets de Ficello et les fromages en morceaux de taille égale afin d'obtenir des segments uniformes pour un enrobage cohérent.",
+   "Préparer la pâte en mélangeant la farine, l'œuf battu et le lait jusqu'à obtenir une consistance lisse et légèrement épaisse.",
+   "Assembler la garniture en combinant Ficello râpé et mozzarella en morceaux dans un bol, puis saler et poivrer légèrement.",
+   "Enrober les bâtonnets de fromage avec le mélange de fromage râpé jusqu'à ce qu'ils soient généreusement fourrés et bien recouverts.",
+   "Rouler les bâtonnets farcis dans la farine, puis les tremper dans la préparation liquide, et enfin les enrober avec la chapelure pour une couche croustillante.",
+   "Chauffer l'huile dans une friteuse ou une casserole profonde à 180°C. Plonger les bâtonnets et les cuire jusqu'à coloration dorée et croustillante, environ 3 à 4 minutes.",
+   "Égoutter sur du papier absorbant et servir chaud avec une sauce dip au choix."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "ficello extra-frais râpé",
+    "texte": "150 g de ficello extra-frais râpé",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "bâtonnets de mozzarella",
+    "texte": "120 g de bâtonnets de mozzarella",
+    "unite": "g",
+    "valeur": 120
+   },
+   {
+    "reste": "fromage Ficello tranché en bâtonnets",
+    "texte": "200 g de fromage Ficello tranché en bâtonnets",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "farine tout usage",
+    "texte": "60 g de farine tout usage",
+    "unite": "g",
+    "valeur": 60
+   },
+   {
+    "reste": "œuf battu",
+    "texte": "1 œuf battu",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "lait",
+    "texte": "60 ml de lait",
+    "unite": "ml",
+    "valeur": 60
+   },
+   {
+    "reste": "chapelure",
+    "texte": "120 g de chapelure",
+    "unite": "g",
+    "valeur": 120
+   },
+   {
+    "reste": "huile de friture",
+    "texte": "1 L d'huile de friture",
+    "unite": "L",
+    "valeur": 1
+   },
+   {
+    "reste": "sel fin",
+    "texte": "1 g de sel fin",
+    "unite": "g",
+    "valeur": 1
+   },
+   {
+    "reste": "poivre noir moulu",
+    "texte": "0,5 c. à café de poivre noir moulu",
+    "unite": "c. à café",
+    "valeur": 0.5
+   }
+  ],
+  "mc": [
+   "Mettre la farine, l'œuf et le lait dans le bol, mélanger <b>15 s / vitesse 4</b>. Réserver la pâte.",
+   "Couper les fromages en bâtonnets, les enrober de pâte puis de chapelure.",
+   "Frire dans l'huile chaude jusqu'à ce qu'ils soient dorés et égoutter."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/fdAlANZjtYNKY2HHW8uG-3b9aeae0.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-112",
+  "temps": "25 min",
+  "titre": "Crispy Ficello - Bâtons fromagers croustillants",
+  "updatedAt": "2026-12-01T11:45:02.574Z"
  },
  {
   "id": "fO8Hh1xbU6RmTXhfxrU6",
