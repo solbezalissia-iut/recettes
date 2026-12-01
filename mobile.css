@@ -200,3 +200,13 @@ button, a, .recipe-card, .tab-btn { -webkit-tap-highlight-color: transparent; }
   .filters-toggle span { display: none; }
   .filters-toggle { padding: 0 0.8rem; }
 }
+
+/* Boutons de la fiche recette (modifier, supprimer, fermer) : sous la barre d'état de l'iPhone,
+   sinon iOS les floute et ils ne répondent plus au toucher */
+@media (max-width: 780px) {
+  .modal-back, .modal-edit, .modal-delete, .modal-close { top: calc(env(safe-area-inset-top, 0px) + 2.25rem) !important; }
+  .modal-edit, .modal-delete, .modal-close { width: 40px; height: 40px; }
+  .modal-close { right: 1rem; }
+  .modal-delete { right: 4rem; }
+  .modal-edit { right: 7rem; }
+}

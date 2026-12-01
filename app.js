@@ -39,6 +39,7 @@ const STATIC_RECETTES = (typeof recettes !== 'undefined' ? recettes : []).map((r
   _ownerName: null,
 }));
 
+const STATIC_MAJ = new Map(STATIC_RECETTES.filter(r => r.majLe).map(r => [r._staticId, Date.parse(r.majLe)]));
 let liveRecettes = [];
 let hiddenStaticIds = new Set();
 let allRecettes = STATIC_RECETTES.slice();
@@ -47,7 +48,10 @@ let currentUser = null;
 function refreshRecettes() {
   // Une recette d'origine modifiée par Alissia devient une recette "live" qui la remplace
   // (elle porte replacesStaticId) ; une recette d'origine supprimée par Alissia est masquée.
-  const replacedStaticIds = new Set(liveRecettes.filter(r => r.replacesStaticId).map(r => r.replacesStaticId));
+  // Une recette d'origine mise à jour directement dans le code (champ majLe) reprend le dessus
+  // sur une copie en ligne plus ancienne qu'elle.
+  const live = liveRecettes.filter(r => !(r.replacesStaticId && STATIC_MAJ.has(r.replacesStaticId) && timeOf(r) < STATIC_MAJ.get(r.replacesStaticId)));
+  const replacedStaticIds = new Set(live.filter(r => r.replacesStaticId).map(r => r.replacesStaticId));
   const visibleStatic = STATIC_RECETTES.filter(r =>
     !hiddenStaticIds.has(r._staticId) && !replacedStaticIds.has(r._staticId)
   );
@@ -55,7 +59,7 @@ function refreshRecettes() {
   // reste à sa place dans la liste (avant, elle partait tout à la fin).
   const keyOf = r => r ? (r._docId ? 'live:' + r._docId : r._staticId) : null;
   const openKey = currentRecetteIdx !== null ? keyOf(allRecettes[currentRecetteIdx]) : null;
-  allRecettes = removeDuplicates(mergeVersionDuplicates(mergeAliasedLive(visibleStatic.concat(dedupeLive(liveRecettes)))))
+  allRecettes = removeDuplicates(mergeVersionDuplicates(mergeAliasedLive(visibleStatic.concat(dedupeLive(live)))))
     .sort((a, b) => String(a.titre || '').localeCompare(String(b.titre || ''), 'fr', { sensitivity: 'base' }));
   if (openKey) {
     // La fiche ouverte garde la bonne recette même si sa position a changé

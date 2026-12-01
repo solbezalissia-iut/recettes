@@ -13600,8 +13600,11 @@ const recettes = [
   {
     "id": "static-713",
     "titre": "Courge spaghetti gratinée à la bolognaise",
-    "photo": "photos/enattente.png",
+    "photo": "photos/site/static-713.png",
     "cat": "plat",
+    "photoDetouree": true,
+    "presentation": "free",
+    "majLe": "2026-12-01T17:45:00Z",
     "variantes": [
       {
         "nom": "Avec sauce toute prête",
