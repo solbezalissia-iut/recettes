@@ -4507,6 +4507,57 @@
   "updatedAt": "2026-11-28T08:07:55.800Z"
  },
  {
+  "id": "GC1XKLxCBWRSbKR2j51c",
+  "cat": "maison",
+  "createdAt": "2026-12-01T11:49:22.107Z",
+  "etapes": [
+   "Mettre les copeaux de savon de Marseille et les cristaux de soude dans un grand bocal.",
+   "Verser 1 litre d'eau bouillante dessus.",
+   "Remuer régulièrement jusqu'à ce que le savon soit fondu et le mélange homogène.",
+   "Laisser refroidir : le mélange s'épaissit en refroidissant.",
+   "Mixer brièvement pour obtenir une texture plus fluide et un peu crémeuse, puis laisser prendre. Bien secouer avant chaque utilisation.",
+   "Précaution : les cristaux de soude sont irritants, porter des gants et garder la lessive hors de portée des enfants."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "copeaux de savon de Marseille",
+    "texte": "50 g de copeaux de savon de Marseille",
+    "unite": "g",
+    "valeur": 50
+   },
+   {
+    "reste": "cristaux de soude",
+    "texte": "20 g de cristaux de soude",
+    "unite": "g",
+    "valeur": 20
+   },
+   {
+    "reste": "eau bouillante",
+    "texte": "1 L d'eau bouillante",
+    "unite": "L",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre 1 L d'eau dans le bol et chauffer <b>8 min / 100 °C / vitesse 1</b>.",
+   "Ajouter les copeaux de savon et les cristaux de soude. Mélanger <b>3 min / 90 °C / vitesse 2</b>, jusqu'à ce que le savon soit fondu.",
+   "Verser dans un bocal et laisser refroidir. Une fois épaissie, la remettre dans le bol et mixer <b>10 s / vitesse 4</b> pour une texture lisse.",
+   "Bien laver le bol, le couvercle et le joint à l'eau chaude après usage (produit ménager, porter des gants pour les cristaux de soude)."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "1",
+  "photo": "photos/site/en-ligne/GC1XKLxCBWRSbKR2j51c-ac37c4e4.png",
+  "photoDetouree": true,
+  "portion": "litre",
+  "presentation": "free",
+  "replacesStaticId": "static-682",
+  "temps": "5 min (+ refroidissement)",
+  "titre": "Lessive maison au savon de Marseille",
+  "updatedAt": "2026-12-01T11:49:22.107Z"
+ },
+ {
   "id": "GDRQPKRPtISbmxE7jvFA",
   "cat": "apero",
   "createdAt": "2026-12-01T11:39:11.998Z",
