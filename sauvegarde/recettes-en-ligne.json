@@ -3388,6 +3388,66 @@
   "updatedAt": "2026-11-28T08:31:15.840Z"
  },
  {
+  "id": "Cx2yI5A7DbfdRdSbPoln",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:57:09.579Z",
+  "etapes": [
+   "Dans un bol ou un pot avec couvercle, verser la moutarde, le vinaigre, le sel et le poivre.",
+   "Mélanger ou fouetter jusqu'à obtenir une texture homogène.",
+   "Ajouter l'huile d'olive petit à petit en fouettant (ou en secouant le pot fermé) jusqu'à ce que la vinaigrette soit bien émulsionnée.",
+   "Goûter et rectifier l'assaisonnement si besoin.",
+   "Se conserve quelques jours au réfrigérateur ; secouer à nouveau avant chaque utilisation."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "moutarde de Dijon",
+    "texte": "1 c. à soupe de moutarde de Dijon",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "3 c. à soupe d'huile d'olive",
+    "unite": "c. à soupe",
+    "valeur": 3
+   },
+   {
+    "reste": "vinaigre balsamique ou de cidre",
+    "texte": "1 c. à soupe de vinaigre balsamique ou de cidre",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "poivre",
+    "texte": "1 pincée de poivre",
+    "unite": "pincée",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre la moutarde, le vinaigre, le sel et le poivre dans le bol.",
+   "Mélanger <b>30 s / vitesse 4</b> en versant l'huile sur le couvercle (elle s'écoule doucement par l'ouverture)."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/Cx2yI5A7DbfdRdSbPoln-b573f19a.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-375",
+  "temps": "5 min",
+  "titre": "Vinaigrette maison à la moutarde",
+  "updatedAt": "2026-12-01T11:57:09.579Z"
+ },
+ {
   "id": "DneyAfu4Fr0hRTrYotEz",
   "cat": "dessert",
   "createdAt": "2026-11-27T15:54:29.411Z",
