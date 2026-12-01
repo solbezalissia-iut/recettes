@@ -8364,6 +8364,223 @@
   "updatedAt": "2026-11-28T09:24:46.465Z"
  },
  {
+  "id": "QfMWc3woReCiyYbCqGMe",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:42:05.695Z",
+  "etapes": [
+   "Couper la pomme de terre en tranches très fines à la mandoline.",
+   "Transférer les tranches dans un bol et ajouter l'huile d'olive, les flocons de piment, le cumin, la fécule de maïs, le poivre et une pincée de sel.",
+   "Mélanger pour bien enrober les tranches et les répartir sur une plaque à pâtisserie.",
+   "Cuire les chips pendant 25 min à 200°C."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "pomme de terre",
+    "texte": "1 pomme de terre",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "1 c. à soupe d'huile d'olive",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "flocons de piment",
+    "texte": "0,5 c. à café de flocons de piment",
+    "unite": "c. à café",
+    "valeur": 0.5
+   },
+   {
+    "reste": "cumin",
+    "texte": "0,25 c. à café de cumin",
+    "unite": "c. à café",
+    "valeur": 0.25
+   },
+   {
+    "reste": "fécule de maïs",
+    "texte": "2 c. à soupe de fécule de maïs",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   "poivre",
+   "sel"
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": 2,
+  "photo": "photos/enattente.png",
+  "presentation": "plate",
+  "replacesStaticId": "static-79",
+  "temps": "35 min",
+  "titre": "Chips de pommes de terre maison",
+  "updatedAt": "2026-12-01T11:42:05.695Z",
+  "variantes": [
+   {
+    "etapes": [
+     "Couper la pomme de terre en tranches très fines à la mandoline.",
+     "Transférer les tranches dans un bol et ajouter l'huile d'olive, les flocons de piment, le cumin, la fécule de maïs, le poivre et une pincée de sel.",
+     "Mélanger pour bien enrober les tranches et les répartir sur une plaque à pâtisserie.",
+     "Cuire les chips pendant 25 min à 200°C."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "pomme de terre",
+      "texte": "1 pomme de terre",
+      "unite": null,
+      "valeur": 1
+     },
+     {
+      "reste": "huile d'olive",
+      "texte": "1 c. à soupe d'huile d'olive",
+      "unite": "c. à soupe",
+      "valeur": 1
+     },
+     {
+      "reste": "flocons de piment",
+      "texte": "0,5 c. à café de flocons de piment",
+      "unite": "c. à café",
+      "valeur": 0.5
+     },
+     {
+      "reste": "cumin",
+      "texte": "0,25 c. à café de cumin",
+      "unite": "c. à café",
+      "valeur": 0.25
+     },
+     {
+      "reste": "fécule de maïs",
+      "texte": "2 c. à soupe de fécule de maïs",
+      "unite": "c. à soupe",
+      "valeur": 2
+     },
+     "poivre",
+     "sel"
+    ],
+    "mc": [
+     "Pas besoin du Monsieur Cuisine pour ces chips : les tranches se font à la mandoline et cuisent au four, suivre la version classique."
+    ],
+    "nom": "Épicées au four",
+    "personnes": 2,
+    "photo": "photos/site/en-ligne/QfMWc3woReCiyYbCqGMe-v0-f540d4b5.png",
+    "photoDetouree": true,
+    "temps": "35 min"
+   },
+   {
+    "etapes": [
+     "Couper les pommes de terre en tranches fines à l'aide d'une mandoline ou d'un couteau.",
+     "Rincer les tranches dans un grand volume d'eau pour enlever l'excès d'amidon.",
+     "Bien sécher les tranches à l'aide d'un torchon propre.",
+     "Déposer les tranches sur une assiette et les badigeonner d'huile d'olive des deux côtés.",
+     "Ajouter le sel et le thym sur les tranches en les répartissant uniformément.",
+     "Mettre l'assiette au micro-ondes à puissance maximale pendant 5 à 6 minutes.",
+     "Laisser refroidir les chips quelques minutes avant de déguster."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "pommes de terre",
+      "texte": "2 pommes de terre",
+      "unite": null,
+      "valeur": 2
+     },
+     {
+      "reste": "huile d'olive",
+      "texte": "2 c. à soupe d'huile d'olive",
+      "unite": "c. à soupe",
+      "valeur": 2
+     },
+     "sel",
+     "thym frais"
+    ],
+    "mc": [
+     "Pas besoin du Monsieur Cuisine pour ces chips : cuisson au micro-ondes, suivre la version classique."
+    ],
+    "nom": "Au micro-ondes, thym et huile d’olive",
+    "personnes": "2",
+    "temps": "16 min"
+   },
+   {
+    "etapes": [
+     "Éplucher les pommes de terre.",
+     "Utiliser une mandoline pour trancher finement les pommes de terre.",
+     "Faire tremper les tranches dans un bol d'eau pendant environ 10 minutes.",
+     "Égoutter les tranches et les sécher soigneusement avec un torchon.",
+     "Superposer deux tranches de pommes de terre, les rouler et les maintenir avec un cure-dent.",
+     "Badigeonner les rouleaux avec de l'huile d'olive et saupoudrer de sel.",
+     "Cuire dans une friteuse à air à 200°C pendant 14 minutes, en retournant à mi-cuisson.",
+     "Retirer les cure-dents et ajouter les épices de votre choix."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "pommes de terre",
+      "texte": "2 pommes de terre",
+      "unite": null,
+      "valeur": 2
+     },
+     "huile d'olive extra vierge",
+     "sel",
+     "paprika ou épices au choix"
+    ],
+    "mc": [
+     "Pas besoin du Monsieur Cuisine pour ces chips : cuisson à l'air fryer, suivre la version classique."
+    ],
+    "nom": "Roulées à l’air fryer",
+    "personnes": "2",
+    "temps": "29 min"
+   },
+   {
+    "etapes": [
+     "Éplucher les pommes de terre et les couper en fines rondelles.",
+     "Dans un grand bol, mélanger les rondelles de pommes de terre avec la fécule de maïs.",
+     "Battre le blanc d'œuf dans un autre bol jusqu'à ce qu'il soit mousseux.",
+     "Incorporer délicatement le blanc d'œuf aux pommes de terre enrobées de fécule.",
+     "Chauffer l'huile dans une grande casserole à feu moyen.",
+     "Ajouter les rondelles de pommes de terre dans l'huile chaude.",
+     "Faire frire les chips jusqu'à ce qu'elles soient dorées et croustillantes, environ 3 à 5 minutes.",
+     "Retirer les chips de l'huile et les égoutter sur du papier absorbant."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "pommes de terre",
+      "texte": "500 g de pommes de terre",
+      "unite": "g",
+      "valeur": 500
+     },
+     {
+      "reste": "huile",
+      "texte": "500 ml d'huile",
+      "unite": "ml",
+      "valeur": 500
+     },
+     {
+      "reste": "fécule de maïs",
+      "texte": "50 g de fécule de maïs",
+      "unite": "g",
+      "valeur": 50
+     },
+     {
+      "reste": "blanc d'œuf",
+      "texte": "1 blanc d'œuf",
+      "unite": null,
+      "valeur": 1
+     }
+    ],
+    "mc": [
+     "Pas besoin du Monsieur Cuisine pour ces chips : cuisson à la friture, suivre la version classique (le blanc d'œuf peut se fouetter au fouet du Monsieur Cuisine, vitesse 4, 1 min)."
+    ],
+    "nom": "Soufflées à la fécule (frites)",
+    "personnes": "4",
+    "temps": "35 min"
+   }
+  ]
+ },
+ {
   "id": "QMgNisH4AJItUWfdj62m",
   "cat": "dessert",
   "createdAt": "2026-11-28T08:10:42.252Z",
