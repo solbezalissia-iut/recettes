@@ -8074,9 +8074,9 @@
     "valeur": 800
    },
    {
-    "reste": "gousses d'ail",
+    "reste": "ail",
     "texte": "2 gousses d'ail",
-    "unite": null,
+    "unite": "gousses",
     "valeur": 2
    },
    {
@@ -8102,7 +8102,7 @@
   "replacesStaticId": "static-410",
   "temps": "30 min",
   "titre": "Sauce tomate maison",
-  "updatedAt": "2026-12-01T11:55:50.603Z",
+  "updatedAt": "2026-12-01T11:59:03.653Z",
   "variantes": [
    {
     "etapes": [
@@ -8120,9 +8120,9 @@
       "valeur": 800
      },
      {
-      "reste": "gousses d'ail",
+      "reste": "ail",
       "texte": "2 gousses d'ail",
-      "unite": null,
+      "unite": "gousses",
       "valeur": 2
      },
      {
@@ -8181,9 +8181,9 @@
       "valeur": 2
      },
      {
-      "reste": "gousses d'ail",
+      "reste": "ail",
       "texte": "2 gousses d'ail",
-      "unite": null,
+      "unite": "gousses",
       "valeur": 2
      },
      {
@@ -8201,9 +8201,9 @@
      "sel",
      "poivre noir",
      {
-      "reste": "feuilles de basilic frais",
+      "reste": "basilic frais",
       "texte": "6 feuilles de basilic frais",
-      "unite": null,
+      "unite": "feuilles",
       "valeur": 6
      },
      {
