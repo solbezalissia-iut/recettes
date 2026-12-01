@@ -6074,6 +6074,122 @@
   ]
  },
  {
+  "id": "JK1isHPs4iLNSa0uA7QF",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:47:13.913Z",
+  "etapes": [
+   "Éplucher les pommes de terre, les cuire à l’eau salée jusqu’à ce qu’elles soient tendres, puis les écraser en purée dense.",
+   "Dans un bol, mélanger les pommes de terre avec les lardons préalablement légèrement dorés à la poêle sans ajouter de matière grasse supplémentaire.",
+   "Ajouter la farine, le jaune d’œuf et la mozzarella coupée en petits dés ; assaisonner avec le sel, le poivre, l’ail et l’oignon en poudre. Bien mélanger.",
+   "Former des croquettes de taille moyenne avec les mains légèrement humides pour éviter que la pâte colle.",
+   "Préparer la panure: dans une assiette, placer la farine de panure et dans une autre l'œuf battu.",
+   "Passer chaque croquette dans la farine, puis dans l’œuf battu, puis dans le panko pour bien l’enrober.",
+   "Chauffer l’huile à environ 175 °C.",
+   "Frire les croquettes en petites quantités 5 à 7 minutes, jusqu’à ce qu’elles soient dorées.",
+   "Égoutter sur du papier absorbant et servir chaud, éventuellement avec une sauce dip de votre choix.",
+   "Version plus légère : cuire au four préchauffé à 200 °C pendant 15 à 20 minutes en les retournant à mi-cuisson."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "pommes de terre",
+    "texte": "500 g de pommes de terre",
+    "unite": "g",
+    "valeur": 500
+   },
+   {
+    "reste": "sel",
+    "texte": "1 c. à café de sel",
+    "unite": "c. à café",
+    "valeur": 1
+   },
+   {
+    "reste": "poivre",
+    "texte": "1 c. à café de poivre",
+    "unite": "c. à café",
+    "valeur": 1
+   },
+   {
+    "reste": "ail en poudre",
+    "texte": "1 c. à café d'ail en poudre",
+    "unite": "c. à café",
+    "valeur": 1
+   },
+   {
+    "reste": "oignon en poudre",
+    "texte": "1 c. à café d'oignon en poudre",
+    "unite": "c. à café",
+    "valeur": 1
+   },
+   {
+    "reste": "farine",
+    "texte": "2 c. à soupe de farine",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   {
+    "reste": "lardons",
+    "texte": "150 g de lardons",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "jaune d'œuf",
+    "texte": "1 jaune d'œuf",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "mozzarella",
+    "texte": "100 g de mozzarella",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "farine (panure)",
+    "texte": "4 c. à soupe de farine (panure)",
+    "unite": "c. à soupe",
+    "valeur": 4
+   },
+   {
+    "reste": "œuf (panure)",
+    "texte": "1 œuf (panure)",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "chapelure panko",
+    "texte": "150 g de chapelure panko",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "huile (cuisson)",
+    "texte": "1 L d'huile (cuisson)",
+    "unite": "L",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre 500 ml d'eau dans le bol, les pommes de terre en morceaux dans le panier, cuire <b>20 min / 100 °C / vitesse 1</b>.",
+   "Pendant ce temps, dorer les lardons à la poêle.",
+   "Vider l'eau. Mettre les pommes de terre dans le bol avec le sel, le poivre, l'ail et l'oignon en poudre. Écraser <b>10 s / vitesse 4</b>.",
+   "Ajouter la farine, le jaune d'œuf, les lardons et la mozzarella en dés. Mélanger <b>15 s / sens inverse / vitesse 3</b>.",
+   "Former les croquettes, les paner et les frire comme dans la version classique."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/JK1isHPs4iLNSa0uA7QF-1d1c1fad.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-116",
+  "temps": "35 min",
+  "titre": "Croquettes de PDT, lardons et fromage",
+  "updatedAt": "2026-12-01T11:47:13.913Z"
+ },
+ {
   "id": "K4ezw1gw9cfLLd2IBbSq",
   "cat": "plat",
   "createdAt": "2026-12-01T11:33:28.043Z",
