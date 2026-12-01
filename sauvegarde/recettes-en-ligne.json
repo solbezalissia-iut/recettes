@@ -7911,6 +7911,175 @@
   "updatedAt": "2026-11-27T14:31:36.942Z"
  },
  {
+  "id": "MXXTBaRFD9EBh3rXTGhG",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:55:50.603Z",
+  "etapes": [
+   "Faire chauffer l’huile à feu doux et y faire dorer légèrement l’ail émincé.",
+   "Ajouter les tomates en les écrasant à la cuillère, puis le sucre (il corrige l’acidité), le sel et le poivre.",
+   "Laisser mijoter 20 minutes à découvert, jusqu’à ce que la sauce épaississe.",
+   "Ajouter le basilic ciselé hors du feu. Mixer si vous la voulez lisse."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "tomates pelées en conserve",
+    "texte": "800 g de tomates pelées en conserve",
+    "unite": "g",
+    "valeur": 800
+   },
+   {
+    "reste": "gousses d'ail",
+    "texte": "2 gousses d'ail",
+    "unite": null,
+    "valeur": 2
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "3 c. à soupe d'huile d'olive",
+    "unite": "c. à soupe",
+    "valeur": 3
+   },
+   {
+    "reste": "sucre",
+    "texte": "1 pincée de sucre",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   "quelques feuilles de basilic",
+   "sel, poivre"
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": 4,
+  "photo": "photos/enattente.png",
+  "presentation": "bowl",
+  "replacesStaticId": "static-410",
+  "temps": "30 min",
+  "titre": "Sauce tomate maison",
+  "updatedAt": "2026-12-01T11:55:50.603Z",
+  "variantes": [
+   {
+    "etapes": [
+     "Faire chauffer l’huile à feu doux et y faire dorer légèrement l’ail émincé.",
+     "Ajouter les tomates en les écrasant à la cuillère, puis le sucre (il corrige l’acidité), le sel et le poivre.",
+     "Laisser mijoter 20 minutes à découvert, jusqu’à ce que la sauce épaississe.",
+     "Ajouter le basilic ciselé hors du feu. Mixer si vous la voulez lisse."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "tomates pelées en conserve",
+      "texte": "800 g de tomates pelées en conserve",
+      "unite": "g",
+      "valeur": 800
+     },
+     {
+      "reste": "gousses d'ail",
+      "texte": "2 gousses d'ail",
+      "unite": null,
+      "valeur": 2
+     },
+     {
+      "reste": "huile d'olive",
+      "texte": "3 c. à soupe d'huile d'olive",
+      "unite": "c. à soupe",
+      "valeur": 3
+     },
+     {
+      "reste": "sucre",
+      "texte": "1 pincée de sucre",
+      "unite": "pincée",
+      "valeur": 1
+     },
+     "quelques feuilles de basilic",
+     "sel, poivre"
+    ],
+    "mc": [
+     "Mettre l'ail dans le bol, hacher <b>3 s / vitesse 7</b>. Ajouter l'huile, rissoler <b>2 min / 120 °C / vitesse 1</b>.",
+     "Ajouter les tomates, le sucre, sel et poivre. Cuire <b>25 min / 100 °C / vitesse 1</b>, sans le gobelet (panier posé sur le couvercle).",
+     "Ajouter le basilic. Pour une sauce lisse, mixer <b>15 s / vitesse 7</b>."
+    ],
+    "nom": "Classique",
+    "personnes": 4,
+    "photo": "photos/site/en-ligne/MXXTBaRFD9EBh3rXTGhG-v0-5596d0f8.jpg",
+    "photoDetouree": false,
+    "temps": "30 min"
+   },
+   {
+    "etapes": [
+     "Couper le poivron en lanières et la courgette en demi-rondelles.",
+     "Faire chauffer l'huile dans une poêle à feu moyen. Ajouter l'ail écrasé et faire revenir jusqu'à ce qu'il soit translucide.",
+     "Ajouter le poivron et la courgette, poursuivre la cuisson en remuant jusqu'à ce qu'ils soient tendres, environ 5 à 7 minutes.",
+     "Verser les tomates pelées concassées et l'eau. Mélanger et laisser mijoter 6 à 8 minutes. Saler et poivrer.",
+     "Ajouter le basilic ciselé et couvrir quelques instants pour parfumer.",
+     "Servir chaud, saupoudrer de parmesan râpé."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "poivron rouge",
+      "texte": "1 poivron rouge",
+      "unite": null,
+      "valeur": 1
+     },
+     {
+      "reste": "courgette",
+      "texte": "1 courgette",
+      "unite": null,
+      "valeur": 1
+     },
+     {
+      "reste": "huile d'olive",
+      "texte": "2 c. à soupe d'huile d'olive",
+      "unite": "c. à soupe",
+      "valeur": 2
+     },
+     {
+      "reste": "gousses d'ail",
+      "texte": "2 gousses d'ail",
+      "unite": null,
+      "valeur": 2
+     },
+     {
+      "reste": "tomates pelées concassées",
+      "texte": "400 g de tomates pelées concassées",
+      "unite": "g",
+      "valeur": 400
+     },
+     {
+      "reste": "eau",
+      "texte": "50 ml d'eau",
+      "unite": "ml",
+      "valeur": 50
+     },
+     "sel",
+     "poivre noir",
+     {
+      "reste": "feuilles de basilic frais",
+      "texte": "6 feuilles de basilic frais",
+      "unite": null,
+      "valeur": 6
+     },
+     {
+      "reste": "parmesan râpé",
+      "texte": "20 g de parmesan râpé",
+      "unite": "g",
+      "valeur": 20
+     }
+    ],
+    "mc": [
+     "Mettre l'ail dans le bol, hacher <b>3 s / vitesse 7</b>. Ajouter l'huile, le poivron en lanières et la courgette, cuire <b>8 min / 120 °C / sens inverse / vitesse 1</b>.",
+     "Ajouter les tomates, l'eau, sel et poivre. Cuire <b>15 min / 100 °C / sens inverse / vitesse 1</b>, sans le gobelet.",
+     "Ajouter le basilic et le parmesan, mélanger <b>10 s / sens inverse / vitesse 2</b>."
+    ],
+    "nom": "Aux légumes sautés et parmesan",
+    "personnes": "4",
+    "temps": "30 min"
+   }
+  ]
+ },
+ {
   "id": "n8tGBscDwQV96UlspuOT",
   "cat": "dessert",
   "createdAt": "2026-11-27T15:47:19.967Z",
