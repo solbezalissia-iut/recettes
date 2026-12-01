@@ -8412,11 +8412,11 @@
   "ownerName": "Alissia Solbez",
   "personnes": 2,
   "photo": "photos/enattente.png",
-  "presentation": "bowl",
+  "presentation": "plate",
   "replacesStaticId": "static-79",
   "temps": "35 min",
   "titre": "Chips de pommes de terre maison",
-  "updatedAt": "2026-12-01T11:43:01.509Z",
+  "updatedAt": "2026-12-01T11:43:31.446Z",
   "variantes": [
    {
     "etapes": [
@@ -8465,7 +8465,7 @@
     ],
     "nom": "Épicées au four",
     "personnes": 2,
-    "photo": "photos/site/en-ligne/QfMWc3woReCiyYbCqGMe-v0-533b957b.jpg",
+    "photo": "photos/site/en-ligne/QfMWc3woReCiyYbCqGMe-v0-6fbcddb4.jpg",
     "photoDetouree": false,
     "temps": "35 min"
    },
@@ -8960,6 +8960,83 @@
   "temps": "30 min (+ 3 h au frais)",
   "titre": "Truffes au chocolat",
   "updatedAt": "2026-11-28T08:39:49.482Z"
+ },
+ {
+  "id": "Sdo6W90OubCnobgXOrMP",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:44:14.096Z",
+  "etapes": [
+   "Préchauffer le four à 180°C et tapisser une plaque de cuisson avec du papier sulfurisé.",
+   "Dans un bol, mélanger la farine, le parmesan, le sel et le poivre.",
+   "Dans un autre bol, faire fondre le beurre puis ajouter l'œuf et mélanger jusqu'à obtenir une consistance homogène.",
+   "Incorporer le mélange beurre-œuf au mélange sec et pétrir légèrement jusqu'à former une pâte homogène.",
+   "Étaler la pâte sur environ 1 cm d'épaisseur et découper des cercles ou des rectangles selon la plaque.",
+   "Parsemer de graines de pavot et appuyer légèrement pour les faire adhérer.",
+   "Cuire au four pendant environ 12 à 15 minutes, ou jusqu'à ce que les bords soient dorés.",
+   "Laisser refroidir sur une grille avant de servir à l'apéro."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "farine de blé",
+    "texte": "150 g de farine de blé",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "beurre doux",
+    "texte": "100 g de beurre doux",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "parmesan râpé",
+    "texte": "60 g de parmesan râpé",
+    "unite": "g",
+    "valeur": 60
+   },
+   {
+    "reste": "œuf",
+    "texte": "1 œuf",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "poivre noir moulu",
+    "texte": "2 g de poivre noir moulu",
+    "unite": "g",
+    "valeur": 2
+   },
+   {
+    "reste": "graines de pavot",
+    "texte": "10 g de graines de pavot",
+    "unite": "g",
+    "valeur": 10
+   }
+  ],
+  "mc": [
+   "Préchauffer le four à 180 °C.",
+   "Mettre le beurre dans le bol et faire fondre <b>2 min / 60 °C / vitesse 2</b>. Ajouter l'œuf, mélanger <b>10 s / vitesse 3</b>.",
+   "Ajouter la farine, le parmesan, le sel, le poivre et le pavot. Pétrir <b>30 s / mode pétrin</b>.",
+   "Étaler sur 1 cm, découper et cuire comme dans la version classique."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "6",
+  "photo": "photos/site/en-ligne/Sdo6W90OubCnobgXOrMP-1cf3b736.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-97",
+  "temps": "30 min",
+  "titre": "Cookies salés rapides au beurre et parmesan",
+  "updatedAt": "2026-12-01T11:44:14.096Z"
  },
  {
   "id": "SjhRo8Eh6uixnFHki3ik",
