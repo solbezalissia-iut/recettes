@@ -9568,6 +9568,72 @@
   "updatedAt": "2026-11-28T08:10:42.252Z"
  },
  {
+  "id": "QYh19CrW8qwF1K1DMxGt",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:54:03.069Z",
+  "etapes": [
+   "Faire réduire les échalotes ciselées, le vinaigre, la moitié de l’estragon et le poivre jusqu’à ce qu’il ne reste presque plus de liquide. Laisser tiédir.",
+   "Ajouter les jaunes et 2 cuillères à soupe d’eau, puis fouetter au bain-marie à feu très doux jusqu’à obtenir une mousse épaisse (le fouet laisse des traces).",
+   "Hors du feu, incorporer le beurre tiède en filet en fouettant sans arrêt.",
+   "Filtrer si désiré, saler et ajouter le reste d’estragon. Servir tiède avec une viande grillée."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "échalotes",
+    "texte": "2 échalotes",
+    "unite": null,
+    "valeur": 2
+   },
+   {
+    "reste": "vinaigre de vin blanc",
+    "texte": "10 cl de vinaigre de vin blanc",
+    "unite": "cl",
+    "valeur": 10
+   },
+   {
+    "reste": "estragon haché",
+    "texte": "3 c. à soupe d'estragon haché",
+    "unite": "c. à soupe",
+    "valeur": 3
+   },
+   {
+    "reste": "jaunes d'œufs",
+    "texte": "3 jaunes d'œufs",
+    "unite": null,
+    "valeur": 3
+   },
+   {
+    "reste": "beurre clarifié ou fondu",
+    "texte": "150 g de beurre clarifié ou fondu",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "sel, poivre concassé",
+    "texte": "sel, poivre concassé",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre les échalotes dans le bol, hacher <b>4 s / vitesse 5</b>. Ajouter le vinaigre, la moitié de l'estragon et le poivre. Réduire <b>8 min / 100 °C / vitesse 1</b>, sans le gobelet, jusqu'à ce qu'il ne reste presque plus de liquide. Laisser tiédir 5 minutes.",
+   "Ajouter les jaunes et 2 c. à soupe d'eau. Insérer le fouet et cuire <b>6 min / 70 °C / vitesse 3</b> en versant le beurre clarifié en filet sur le couvercle.",
+   "Ajouter le reste d'estragon et le sel, <b>5 s / vitesse 2</b>. Servir aussitôt."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/QYh19CrW8qwF1K1DMxGt-56d93eb6.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "bowl",
+  "replacesStaticId": "static-470",
+  "temps": "25 min",
+  "titre": "Sauce béarnaise",
+  "updatedAt": "2026-12-01T11:54:03.069Z"
+ },
+ {
   "id": "R3O9jRx5Rj5MQhmzhRyi",
   "cat": "dessert",
   "createdAt": "2026-11-28T09:15:42.779Z",
@@ -9979,6 +10045,78 @@
   "temps": "2 h 30",
   "titre": "Bouillon de volaille maison",
   "updatedAt": "2026-11-28T09:17:15.410Z"
+ },
+ {
+  "id": "t1Y3fv7uWztpObiaO5sr",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:53:42.849Z",
+  "etapes": [
+   "Faire revenir l’échalote ciselée dans le beurre (idéalement dans la poêle de cuisson de la viande).",
+   "Ajouter le poivre concassé, puis déglacer au cognac.",
+   "Verser le fond de veau et laisser réduire de moitié.",
+   "Ajouter la crème et laisser épaissir 3 à 4 minutes. Saler et servir avec un steak."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "échalote",
+    "texte": "1 échalote",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "poivre noir concassé",
+    "texte": "1 c. à soupe de poivre noir concassé",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "cognac (facultatif)",
+    "texte": "3 cl de cognac (facultatif)",
+    "unite": "cl",
+    "valeur": 3
+   },
+   {
+    "reste": "fond de veau ou bouillon",
+    "texte": "100 ml de fond de veau ou bouillon",
+    "unite": "ml",
+    "valeur": 100
+   },
+   {
+    "reste": "crème liquide",
+    "texte": "200 ml de crème liquide",
+    "unite": "ml",
+    "valeur": 200
+   },
+   {
+    "reste": "beurre",
+    "texte": "10 g de beurre",
+    "unite": "g",
+    "valeur": 10
+   },
+   {
+    "reste": "sel",
+    "texte": "sel",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre l'échalote dans le bol, hacher <b>4 s / vitesse 5</b>. Ajouter le beurre, rissoler <b>2 min / 120 °C / vitesse 1</b>.",
+   "Ajouter le poivre et le cognac, <b>2 min / 120 °C / vitesse 1</b>, sans le gobelet.",
+   "Ajouter le fond de veau, cuire <b>5 min / 100 °C / vitesse 1</b>, sans le gobelet. Ajouter la crème et le sel, <b>4 min / 90 °C / vitesse 2</b>."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/t1Y3fv7uWztpObiaO5sr-0b00c0bd.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "bowl",
+  "replacesStaticId": "static-471",
+  "temps": "15 min",
+  "titre": "Sauce au poivre",
+  "updatedAt": "2026-12-01T11:53:42.849Z"
  },
  {
   "id": "TIMOvFJH7GWrzX0F0Olh",
