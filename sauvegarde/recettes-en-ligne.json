@@ -2551,6 +2551,73 @@
   ]
  },
  {
+  "id": "cDuK8fOaqgGrdqCdlsMG",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:52:33.764Z",
+  "etapes": [
+   "Faire griller les pignons à sec dans une poêle 2 minutes, puis les laisser refroidir.",
+   "Mixer le basilic, les pignons, l’ail et le sel en versant l’huile petit à petit.",
+   "Ajouter le parmesan et mixer brièvement.",
+   "Conserver au réfrigérateur dans un pot couvert d’un filet d’huile, jusqu’à 5 jours."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "basilic frais (feuilles)",
+    "texte": "50 g de basilic frais (feuilles)",
+    "unite": "g",
+    "valeur": 50
+   },
+   {
+    "reste": "parmesan râpé",
+    "texte": "50 g de parmesan râpé",
+    "unite": "g",
+    "valeur": 50
+   },
+   {
+    "reste": "pignons de pin",
+    "texte": "30 g de pignons de pin",
+    "unite": "g",
+    "valeur": 30
+   },
+   {
+    "reste": "ail",
+    "texte": "1 gousse d'ail",
+    "unite": "gousse",
+    "valeur": 1
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "100 ml d'huile d'olive",
+    "unite": "ml",
+    "valeur": 100
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Faire griller les pignons : dans le bol, <b>4 min / 120 °C / vitesse 1</b>, sans le gobelet. Laisser refroidir.",
+   "Mettre le parmesan en morceaux et l'ail dans le bol. Hacher <b>10 s / vitesse 8</b>.",
+   "Ajouter le basilic, les pignons et le sel. Mixer <b>10 s / vitesse 7</b>, puis ajouter l'huile par l'ouverture, <b>20 s / vitesse 5</b>.",
+   "Conserver au réfrigérateur sous un filet d'huile."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/cDuK8fOaqgGrdqCdlsMG-90031a32.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-411",
+  "temps": "10 min",
+  "titre": "Pesto maison au basilic",
+  "updatedAt": "2026-12-01T11:52:33.764Z"
+ },
+ {
   "id": "CH0b5ox7eogz0yQ1wbOG",
   "cat": "dessert",
   "createdAt": "2026-11-27T15:44:54.002Z",
