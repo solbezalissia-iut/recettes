@@ -51403,6 +51403,52 @@ const recettes = [
       "Ajouter la farine, le reste du sucre, le sel, le zeste, les œufs et la fleur d'oranger, pétrir <b>3 min / mode pétrin</b>. Ajouter le beurre mou en morceaux et pétrir <b>4 min / mode pétrin</b>.",
       "Laisser pousser 1 h 30 dans le bol fermé, puis étaler, trouer, garnir de beurre et de sucre et cuire 18 à 22 minutes à 200 °C comme dans la version classique (le robot ne peut pas faire la croûte de sucre, elle se fait au four)."
     ]
+  },
+  {
+    "id": "static-714",
+    "titre": "Spray éclaircissant camomille et citron (cheveux blonds)",
+    "photo": "photos/enattente.png",
+    "cat": "maison",
+    "temps": "10 min (+ 8 à 12 h d'infusion)",
+    "personnes": "1",
+    "ingredients": [
+      {
+        "texte": "150 ml d'eau",
+        "valeur": 150,
+        "unite": "ml",
+        "reste": "eau"
+      },
+      {
+        "texte": "5 g de fleurs de camomille séchées (2 c. à soupe bombées, ou 3 sachets d'infusion)",
+        "valeur": 5,
+        "unite": "g",
+        "reste": "fleurs de camomille séchées (2 c. à soupe bombées, ou 3 sachets d'infusion)"
+      },
+      {
+        "texte": "20 ml de jus de citron (environ ½ citron), bien filtré",
+        "valeur": 20,
+        "unite": "ml",
+        "reste": "jus de citron (environ ½ citron), bien filtré"
+      }
+    ],
+    "etapes": [
+      "Porter l'eau à ébullition, couper le feu et ajouter la camomille.",
+      "Couvrir et laisser infuser toute une nuit (8 à 12 h) : plus l'infusion est concentrée, plus le spray est efficace.",
+      "Filtrer très finement (filtre à café ou tissu propre) en pressant bien les fleurs, pour que le vaporisateur ne se bouche pas. Il reste environ 105 ml d'infusion.",
+      "Ajouter le jus de citron filtré, mélanger et verser dans un flacon vaporisateur de 125 ml.",
+      "Conserver au réfrigérateur, 7 jours maximum. Jeter le spray s'il devient trouble ou sent bizarre, et refaire une fournée chaque semaine.",
+      "Application : vaporiser une fois par jour ou tous les deux jours, sur cheveux propres et essorés ou directement sur cheveux secs les jours sans shampooing. Insister sur les longueurs et les mèches de devant, sans saturer ni toucher la racine, puis peigner pour répartir.",
+      "Laisser sécher sans rincer, si possible au soleil ou près d'une fenêtre lumineuse (20 à 30 min) : c'est ce qui active l'éclaircissement.",
+      "Résultat : de jolis reflets dorés après 3 à 4 semaines sur blond foncé (plus lent en hiver). Prendre une photo avant de commencer pour pouvoir comparer.",
+      "Entretien : faire un masque hydratant une fois par semaine, car le citron dessèche les pointes.",
+      "Précautions : ne pas vaporiser sur la peau (citron + soleil = risque de taches ou de brûlures). La camomille peut donner des allergies (même famille que l'ambroisie) : faire un test au creux du coude 24 h avant. Tester d'abord sur une mèche cachée si les cheveux sont colorés ou méchés."
+    ],
+    "mc": [
+      "Mettre 150 ml d'eau dans le bol et chauffer <b>6 min / 100 °C / vitesse 1</b>.",
+      "Ajouter la camomille, mélanger <b>10 s / vitesse 1</b>, puis verser dans un bocal fermé et laisser infuser toute une nuit.",
+      "Filtrer, ajouter le jus de citron et terminer comme dans la version classique. Bien rincer le bol après usage."
+    ],
+    "portion": "flacon de 125 ml"
   }
 ];
 
