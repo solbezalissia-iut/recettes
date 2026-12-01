@@ -4195,6 +4195,83 @@
   "updatedAt": "2026-11-28T08:07:55.800Z"
  },
  {
+  "id": "GDRQPKRPtISbmxE7jvFA",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:39:11.998Z",
+  "etapes": [
+   "Couper le camembert en portions épaisses tout en conservant l'intérieur crémeux; réserver sur un plat.",
+   "Préparer une station de panure: dans un bol, battre l'œuf jusqu'à ce qu'il soit homogène.",
+   "Dans un autre bol, mélanger la farine avec une pincée de sel et de poivre.",
+   "Dans un troisième bol, placer la chapelure pour la panure finale.",
+   "Enrober chaque portion de camembert dans la farine, puis dans l'œuf battu, et enfin dans la chapelure pour obtenir une couche uniforme.",
+   "Chauffer l'huile dans une poêle profonde à feu moyen jusqu'à environ 170°C équivalent, ou utilisez une friteuse légère.",
+   "Plonger les portions panées dans l'huile chaude et cuire jusqu'à ce que la croûte soit dorée et croustillante, environ 2 à 3 minutes par face.",
+   "Égoutter sur du papier absorbant et saupoudrer légèrement de sel si nécessaire.",
+   "Servir immédiatement avec une sauce légère ou une salade verte pour équilibrer le plat."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "camembert",
+    "texte": "1 camembert",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "œuf",
+    "texte": "1 œuf",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "chapelure",
+    "texte": "60 g de chapelure",
+    "unite": "g",
+    "valeur": 60
+   },
+   {
+    "reste": "farine",
+    "texte": "40 g de farine",
+    "unite": "g",
+    "valeur": 40
+   },
+   {
+    "reste": "huile végétale",
+    "texte": "500 ml d'huile végétale",
+    "unite": "ml",
+    "valeur": 500
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "poivre noir",
+    "texte": "1 pincée de poivre noir",
+    "unite": "pincée",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Chapelure maison si besoin : pain sec dans le bol, <b>15 s / vitesse 8</b>.",
+   "Couper le camembert en portions, les passer dans la farine assaisonnée, l'œuf battu puis la chapelure.",
+   "Frire dans l'huile chaude jusqu'à ce que la panure soit dorée et égoutter."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/GDRQPKRPtISbmxE7jvFA-622dd75a.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-61",
+  "temps": "23 min",
+  "titre": "Camembert pané rapide",
+  "updatedAt": "2026-12-01T11:39:11.998Z"
+ },
+ {
   "id": "gHCqi3BDGNNbibqtPGNh",
   "cat": "dessert",
   "createdAt": "2026-11-27T15:49:03.110Z",
