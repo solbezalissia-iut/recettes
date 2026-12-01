@@ -7221,6 +7221,96 @@
   "updatedAt": "2026-11-27T15:47:19.967Z"
  },
  {
+  "id": "NggPms2yYNEpmbYMOLlV",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:39:51.505Z",
+  "etapes": [
+   "Éplucher les bananes et les trancher très finement à la mandoline, en long ou en rondelles.",
+   "Les plonger par petites quantités dans l’huile chauffée à 175 °C et frire 2 à 3 minutes jusqu’à ce qu’elles soient dorées.",
+   "Égoutter sur du papier absorbant, saler et épicer aussitôt. Elles deviennent croustillantes en refroidissant."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "bananes plantain vertes",
+    "texte": "2 bananes plantain vertes",
+    "unite": null,
+    "valeur": 2
+   },
+   "huile pour friture",
+   "sel",
+   "paprika ou piment (facultatif)"
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": 4,
+  "photo": "photos/enattente.png",
+  "presentation": "free",
+  "replacesStaticId": "static-662",
+  "temps": "20 min",
+  "titre": "Chips de banane",
+  "updatedAt": "2026-12-01T11:39:51.505Z",
+  "variantes": [
+   {
+    "etapes": [
+     "Éplucher les bananes et les trancher très finement à la mandoline, en long ou en rondelles.",
+     "Les plonger par petites quantités dans l’huile chauffée à 175 °C et frire 2 à 3 minutes jusqu’à ce qu’elles soient dorées.",
+     "Égoutter sur du papier absorbant, saler et épicer aussitôt. Elles deviennent croustillantes en refroidissant."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "bananes plantain vertes",
+      "texte": "2 bananes plantain vertes",
+      "unite": null,
+      "valeur": 2
+     },
+     "huile pour friture",
+     "sel",
+     "paprika ou piment (facultatif)"
+    ],
+    "mc": [
+     "Pas besoin du Monsieur Cuisine pour cette recette : les chips se font à la friture, suivre la version classique."
+    ],
+    "nom": "Banane plantain frite",
+    "personnes": 4,
+    "photo": "photos/site/en-ligne/NggPms2yYNEpmbYMOLlV-v0-9a59f4c3.png",
+    "photoDetouree": true,
+    "temps": "20 min"
+   },
+   {
+    "etapes": [
+     "Éplucher la banane et la couper en fines rondelles.",
+     "Les mettre dans un bol et les enrober légèrement d'huile d'olive.",
+     "Préchauffer l'air fryer à 160 °C quelques minutes.",
+     "Ranger les rondelles en une seule couche dans le panier.",
+     "Cuire 20 minutes à 160 °C en secouant le panier à mi-cuisson."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "banane mi-mûre",
+      "texte": "1 banane mi-mûre",
+      "unite": null,
+      "valeur": 1
+     },
+     {
+      "reste": "huile d'olive",
+      "texte": "1 cl d'huile d'olive",
+      "unite": "cl",
+      "valeur": 1
+     }
+    ],
+    "mc": [
+     "Pas besoin du Monsieur Cuisine pour cette recette : la cuisson se fait à l'air fryer, suivre la version classique."
+    ],
+    "nom": "Banane douce à l’huile d’olive (air fryer)",
+    "personnes": "1",
+    "temps": "25 min"
+   }
+  ]
+ },
+ {
   "id": "nGqjNd0azWeKOT8NNygk",
   "cat": "plat",
   "createdAt": "2026-11-28T09:15:13.402Z",
