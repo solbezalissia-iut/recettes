@@ -11050,6 +11050,91 @@
   "updatedAt": "2026-11-28T08:21:46.850Z"
  },
  {
+  "id": "wATWspybPHgzyyMGFB8i",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:51:01.547Z",
+  "etapes": [
+   "Couper le concombre et le poivron en petits dés.",
+   "Égoutter le thon et l'émietter dans un bol.",
+   "Ajouter la mayonnaise maison, le ketchup, le jus de citron, le sel, le poivre et le persil ciselé.",
+   "Incorporer le concombre et le poivron.",
+   "Mélanger jusqu'à obtenir une crème homogène et réserver au frais."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "thon",
+    "texte": "3 boîtes de thon",
+    "unite": "boîtes",
+    "valeur": 3
+   },
+   {
+    "reste": "mayonnaise maison",
+    "texte": "2,5 c. à soupe de mayonnaise maison",
+    "unite": "c. à soupe",
+    "valeur": 2.5
+   },
+   {
+    "reste": "ketchup",
+    "texte": "1 c. à soupe de ketchup",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "poivron vert",
+    "texte": "0,5 poivron vert",
+    "unite": null,
+    "valeur": 0.5
+   },
+   {
+    "reste": "concombre",
+    "texte": "0,5 concombre",
+    "unite": null,
+    "valeur": 0.5
+   },
+   {
+    "reste": "jus de citron",
+    "texte": "0,5 jus de citron",
+    "unite": null,
+    "valeur": 0.5
+   },
+   {
+    "reste": "sel",
+    "texte": "sel",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "poivre",
+    "texte": "poivre",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "persil frais",
+    "texte": "persil frais",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre le persil dans le bol, hacher <b>3 s / vitesse 7</b>.",
+   "Ajouter le concombre et le poivron en morceaux, hacher <b>3 s / vitesse 4</b> (petits dés).",
+   "Ajouter le thon égoutté, la mayonnaise, le ketchup, le citron, sel et poivre. Mélanger <b>10 s / sens inverse / vitesse 3</b>. Réserver au frais."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/wATWspybPHgzyyMGFB8i-f5925dfb.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-108",
+  "temps": "10 min",
+  "titre": "Crème de thon aux légumes frais",
+  "updatedAt": "2026-12-01T11:51:01.547Z"
+ },
+ {
   "id": "wnYUfXcd0C8WjVS01ILg",
   "cat": "dessert",
   "createdAt": "2026-11-28T09:35:37.942Z",
@@ -12752,6 +12837,74 @@
   "temps": "40 min",
   "titre": "Croquetas de jambón à la béchamel",
   "updatedAt": "2026-12-01T11:46:48.537Z"
+ },
+ {
+  "id": "yrkAYH7hAyzE4TMl8kp4",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:51:26.967Z",
+  "etapes": [
+   "Réduire les framboises en purée légère à l'aide d'une passoire fine pour retirer les grains.",
+   "Dans une casserole, mélanger la purée de framboises avec le sucre et le jus de citron.",
+   "Délayer la maïzena avec l'eau jusqu'à obtenir une pâte fluide sans grumeaux, puis incorporer au mélange framboise-sucre.",
+   "Chauffer à feu moyen en fouettant constamment jusqu'à épaississement.",
+   "Retirer du feu et ajouter le beurre maison coupé en morceaux, puis mélanger jusqu'à obtenir une texture satinée.",
+   "Verser dans un pot et laisser refroidir complètement avant utilisation."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "framboises",
+    "texte": "200 g de framboises",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "sucre",
+    "texte": "40 g de sucre",
+    "unite": "g",
+    "valeur": 40
+   },
+   {
+    "reste": "eau",
+    "texte": "4 g d'eau",
+    "unite": "g",
+    "valeur": 4
+   },
+   {
+    "reste": "jus de citron",
+    "texte": "4 g de jus de citron",
+    "unite": "g",
+    "valeur": 4
+   },
+   {
+    "reste": "maïzena",
+    "texte": "8 g de maïzena",
+    "unite": "g",
+    "valeur": 8
+   },
+   {
+    "reste": "beurre maison",
+    "texte": "20 g de beurre maison",
+    "unite": "g",
+    "valeur": 20
+   }
+  ],
+  "mc": [
+   "Mettre les framboises dans le bol. Mixer <b>20 s / vitesse 8</b>, puis passer au tamis pour retirer les grains.",
+   "Remettre la purée dans le bol avec le sucre, le citron, l'eau et la maïzena. Cuire <b>6 min / 90 °C / vitesse 3</b>.",
+   "Ajouter le beurre et mélanger <b>20 s / vitesse 4</b>. Filmer au contact et réfrigérer."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "3",
+  "photo": "photos/site/en-ligne/yrkAYH7hAyzE4TMl8kp4-7a1dacc4.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "bowl",
+  "replacesStaticId": "static-123",
+  "temps": "18 min",
+  "titre": "Curd de framboise pour garnir vos gâteaux",
+  "updatedAt": "2026-12-01T11:51:26.967Z"
  },
  {
   "id": "z5UsOlTlXqWwbS2X8ewW",
