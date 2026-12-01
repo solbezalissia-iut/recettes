@@ -13602,113 +13602,191 @@ const recettes = [
     "titre": "Courge spaghetti gratinée à la bolognaise",
     "photo": "photos/enattente.png",
     "cat": "plat",
-    "temps": "1 h 15",
-    "personnes": "4",
-    "ingredients": [
+    "variantes": [
       {
-        "texte": "1 grosse courge spaghetti (environ 1,5 kg)",
-        "valeur": 1,
-        "unite": null,
-        "reste": "grosse courge spaghetti (environ 1,5 kg)"
+        "nom": "Avec sauce toute prête",
+        "temps": "1 h",
+        "personnes": "4",
+        "ingredients": [
+          {
+            "texte": "1 grosse courge spaghetti (environ 1,5 kg)",
+            "valeur": 1,
+            "unite": null,
+            "reste": "grosse courge spaghetti (environ 1,5 kg)"
+          },
+          {
+            "texte": "1 c. à soupe d'huile d'olive",
+            "valeur": 1,
+            "unite": "c. à soupe",
+            "reste": "huile d'olive"
+          },
+          {
+            "texte": "800 g de sauce bolognaise toute prête (2 bocaux)",
+            "valeur": 800,
+            "unite": "g",
+            "reste": "sauce bolognaise toute prête (2 bocaux)"
+          },
+          {
+            "texte": "1 c. à soupe de concentré de tomate",
+            "valeur": 1,
+            "unite": "c. à soupe",
+            "reste": "concentré de tomate"
+          },
+          {
+            "texte": "1 gousse d'ail (facultatif)",
+            "valeur": 1,
+            "unite": null,
+            "reste": "gousse d'ail (facultatif)"
+          },
+          {
+            "texte": "1 pincée d'origan ou d'herbes de Provence (facultatif)",
+            "valeur": 1,
+            "unite": "pincée",
+            "reste": "origan ou herbes de Provence (facultatif)"
+          },
+          {
+            "texte": "150 g de mozzarella râpée ou d'emmental",
+            "valeur": 150,
+            "unite": "g",
+            "reste": "mozzarella râpée ou emmental"
+          },
+          {
+            "texte": "40 g de parmesan râpé",
+            "valeur": 40,
+            "unite": "g",
+            "reste": "parmesan râpé"
+          },
+          "sel",
+          "poivre"
+        ],
+        "etapes": [
+          "Préchauffer le four à 200 °C. Couper la courge en deux dans la longueur avec un couteau bien aiguisé et retirer les graines à la cuillère.",
+          "Badigeonner l'intérieur des moitiés avec l'huile d'olive, saler et poivrer. Les poser face coupée contre une plaque recouverte de papier cuisson et cuire 40 à 50 minutes, jusqu'à ce que la chair se détache en filaments à la fourchette.",
+          "Pendant ce temps, verser la sauce bolognaise dans une casserole avec le concentré de tomate, l'ail écrasé et l'origan. Laisser réduire 5 à 10 minutes à feu doux pour qu'elle épaississe : la courge rend de l'eau en cuisant.",
+          "Sortir la courge et laisser les moitiés 2 à 3 minutes retournées sur la plaque pour qu'elles s'égouttent, puis gratter la chair à la fourchette pour former les spaghettis, en les laissant dans la peau.",
+          "Mélanger les spaghettis avec une bonne partie de la sauce directement dans les demi-courges, puis napper du reste.",
+          "Parsemer de mozzarella et de parmesan et passer 8 à 10 minutes sous le grill du four (ou à 220 °C), jusqu'à ce que le dessus soit doré.",
+          "Astuce : si la sauce contient peu de viande, faire revenir 250 à 300 g de bœuf haché et l'ajouter à la sauce avant de la faire réduire."
+        ],
+        "mc": [
+          "Cuire la courge au four comme dans la version classique (elle ne rentre pas dans le bol) : coupée en deux, épépinée, huilée, 40 à 50 minutes à 200 °C face coupée contre la plaque.",
+          "Pendant ce temps, mettre la gousse d'ail dans le bol et hacher <b>3 s / vitesse 5</b>.",
+          "Ajouter la sauce bolognaise, le concentré de tomate et l'origan. Faire réduire <b>10 min / 100 °C / sens inverse / vitesse 1</b>, sans le gobelet et avec le panier de cuisson posé sur le couvercle.",
+          "Égoutter les moitiés de courge 2 à 3 minutes, effilocher la chair à la fourchette, mélanger avec la sauce, parsemer de mozzarella et de parmesan et gratiner 8 à 10 minutes sous le grill."
+        ]
       },
       {
-        "texte": "3 c. à soupe d'huile d'olive",
-        "valeur": 3,
-        "unite": "c. à soupe",
-        "reste": "huile d'olive"
-      },
-      {
-        "texte": "1 oignon",
-        "valeur": 1,
-        "unite": null,
-        "reste": "oignon"
-      },
-      {
-        "texte": "2 gousses d'ail",
-        "valeur": 2,
-        "unite": null,
-        "reste": "gousses d'ail"
-      },
-      {
-        "texte": "1 carotte",
-        "valeur": 1,
-        "unite": null,
-        "reste": "carotte"
-      },
-      {
-        "texte": "500 g de bœuf haché",
-        "valeur": 500,
-        "unite": "g",
-        "reste": "bœuf haché"
-      },
-      {
-        "texte": "700 g de coulis de tomate (passata)",
-        "valeur": 700,
-        "unite": "g",
-        "reste": "coulis de tomate (passata)"
-      },
-      {
-        "texte": "1 c. à soupe de concentré de tomate",
-        "valeur": 1,
-        "unite": "c. à soupe",
-        "reste": "concentré de tomate"
-      },
-      {
-        "texte": "1 c. à café d'origan ou d'herbes de Provence",
-        "valeur": 1,
-        "unite": "c. à café",
-        "reste": "origan ou herbes de Provence"
-      },
-      {
-        "texte": "1 c. à café de sucre",
-        "valeur": 1,
-        "unite": "c. à café",
-        "reste": "sucre"
-      },
-      {
-        "texte": "1 c. à café de sel",
-        "valeur": 1,
-        "unite": "c. à café",
-        "reste": "sel"
-      },
-      {
-        "texte": "0,5 c. à café de poivre",
-        "valeur": 0.5,
-        "unite": "c. à café",
-        "reste": "poivre"
-      },
-      {
-        "texte": "150 g de mozzarella râpée ou d'emmental",
-        "valeur": 150,
-        "unite": "g",
-        "reste": "mozzarella râpée ou emmental"
-      },
-      {
-        "texte": "40 g de parmesan râpé",
-        "valeur": 40,
-        "unite": "g",
-        "reste": "parmesan râpé"
+        "nom": "Bolognaise maison",
+        "temps": "1 h 15",
+        "personnes": "4",
+        "ingredients": [
+          {
+            "texte": "1 grosse courge spaghetti (environ 1,5 kg)",
+            "valeur": 1,
+            "unite": null,
+            "reste": "grosse courge spaghetti (environ 1,5 kg)"
+          },
+          {
+            "texte": "3 c. à soupe d'huile d'olive",
+            "valeur": 3,
+            "unite": "c. à soupe",
+            "reste": "huile d'olive"
+          },
+          {
+            "texte": "1 oignon",
+            "valeur": 1,
+            "unite": null,
+            "reste": "oignon"
+          },
+          {
+            "texte": "2 gousses d'ail",
+            "valeur": 2,
+            "unite": null,
+            "reste": "gousses d'ail"
+          },
+          {
+            "texte": "1 carotte",
+            "valeur": 1,
+            "unite": null,
+            "reste": "carotte"
+          },
+          {
+            "texte": "500 g de bœuf haché",
+            "valeur": 500,
+            "unite": "g",
+            "reste": "bœuf haché"
+          },
+          {
+            "texte": "700 g de coulis de tomate (passata)",
+            "valeur": 700,
+            "unite": "g",
+            "reste": "coulis de tomate (passata)"
+          },
+          {
+            "texte": "1 c. à soupe de concentré de tomate",
+            "valeur": 1,
+            "unite": "c. à soupe",
+            "reste": "concentré de tomate"
+          },
+          {
+            "texte": "1 c. à café d'origan ou d'herbes de Provence",
+            "valeur": 1,
+            "unite": "c. à café",
+            "reste": "origan ou herbes de Provence"
+          },
+          {
+            "texte": "1 c. à café de sucre",
+            "valeur": 1,
+            "unite": "c. à café",
+            "reste": "sucre"
+          },
+          {
+            "texte": "1 c. à café de sel",
+            "valeur": 1,
+            "unite": "c. à café",
+            "reste": "sel"
+          },
+          {
+            "texte": "0,5 c. à café de poivre",
+            "valeur": 0.5,
+            "unite": "c. à café",
+            "reste": "poivre"
+          },
+          {
+            "texte": "150 g de mozzarella râpée ou d'emmental",
+            "valeur": 150,
+            "unite": "g",
+            "reste": "mozzarella râpée ou emmental"
+          },
+          {
+            "texte": "40 g de parmesan râpé",
+            "valeur": 40,
+            "unite": "g",
+            "reste": "parmesan râpé"
+          }
+        ],
+        "etapes": [
+          "Préchauffer le four à 200 °C. Couper la courge en deux dans la longueur avec un couteau bien aiguisé et retirer les graines à la cuillère.",
+          "Badigeonner l'intérieur des moitiés avec 1 c. à soupe d'huile d'olive, saler et poivrer. Les poser face coupée contre une plaque recouverte de papier cuisson et cuire 40 à 50 minutes, jusqu'à ce que la chair se détache en filaments à la fourchette.",
+          "Pendant ce temps, hacher finement l'oignon, l'ail et la carotte. Les faire revenir 5 minutes dans une grande poêle avec le reste de l'huile d'olive.",
+          "Ajouter le bœuf haché et le faire dorer à feu vif en l'émiettant.",
+          "Ajouter le coulis de tomate, le concentré, l'origan, le sucre, le sel et le poivre. Laisser mijoter 20 minutes à feu doux, en remuant de temps en temps, jusqu'à ce que la sauce épaississe.",
+          "Retourner les moitiés de courge et gratter la chair à la fourchette pour former les spaghettis, en les laissant dans la peau. Les mélanger avec une bonne partie de la sauce directement dans les demi-courges, puis napper du reste.",
+          "Parsemer de mozzarella et de parmesan et passer 8 à 10 minutes sous le grill du four (ou à 220 °C), jusqu'à ce que le dessus soit doré.",
+          "Astuce : pour aller plus vite, cuire la courge au micro-ondes 12 à 15 minutes à 800 W, face coupée vers le bas dans un plat avec un fond d'eau. Le surplus de sauce se congèle très bien."
+        ],
+        "mc": [
+          "Cuire la courge au four comme dans la version classique (elle ne rentre pas dans le bol) : coupée en deux, épépinée, huilée, 40 à 50 minutes à 200 °C face coupée contre la plaque.",
+          "Pendant ce temps, mettre l'oignon, l'ail et la carotte en morceaux dans le bol. Hacher <b>5 s / vitesse 5</b> et racler les parois avec la spatule.",
+          "Ajouter 2 c. à soupe d'huile d'olive. Faire revenir <b>3 min / 120 °C / vitesse 1</b>.",
+          "Ajouter le bœuf haché. Cuire <b>5 min / 120 °C / sens inverse / vitesse 1</b>.",
+          "Ajouter le coulis de tomate, le concentré, l'origan, le sucre, le sel et le poivre. Mijoter <b>20 min / 100 °C / sens inverse / vitesse 1</b>, sans le gobelet et avec le panier de cuisson posé sur le couvercle pour que la sauce réduise sans éclabousser.",
+          "Effilocher la chair de la courge à la fourchette dans les demi-courges, mélanger avec la sauce, parsemer de mozzarella et de parmesan et gratiner 8 à 10 minutes sous le grill."
+        ]
       }
-    ],
-    "etapes": [
-      "Préchauffer le four à 200 °C. Couper la courge en deux dans la longueur avec un couteau bien aiguisé et retirer les graines à la cuillère.",
-      "Badigeonner l'intérieur des moitiés avec 1 c. à soupe d'huile d'olive, saler et poivrer. Les poser face coupée contre une plaque recouverte de papier cuisson et cuire 40 à 50 minutes, jusqu'à ce que la chair se détache en filaments à la fourchette.",
-      "Pendant ce temps, hacher finement l'oignon, l'ail et la carotte. Les faire revenir 5 minutes dans une grande poêle avec le reste de l'huile d'olive.",
-      "Ajouter le bœuf haché et le faire dorer à feu vif en l'émiettant.",
-      "Ajouter le coulis de tomate, le concentré, l'origan, le sucre, le sel et le poivre. Laisser mijoter 20 minutes à feu doux, en remuant de temps en temps, jusqu'à ce que la sauce épaississe.",
-      "Retourner les moitiés de courge et gratter la chair à la fourchette pour former les spaghettis, en les laissant dans la peau. Les mélanger avec une bonne partie de la sauce directement dans les demi-courges, puis napper du reste.",
-      "Parsemer de mozzarella et de parmesan et passer 8 à 10 minutes sous le grill du four (ou à 220 °C), jusqu'à ce que le dessus soit doré.",
-      "Astuce : pour aller plus vite, cuire la courge au micro-ondes 12 à 15 minutes à 800 W, face coupée vers le bas dans un plat avec un fond d'eau. Le surplus de sauce se congèle très bien."
-    ],
-    "mc": [
-      "Cuire la courge au four comme dans la version classique (elle ne rentre pas dans le bol) : coupée en deux, épépinée, huilée, 40 à 50 minutes à 200 °C face coupée contre la plaque.",
-      "Pendant ce temps, mettre l'oignon, l'ail et la carotte en morceaux dans le bol. Hacher <b>5 s / vitesse 5</b> et racler les parois avec la spatule.",
-      "Ajouter 2 c. à soupe d'huile d'olive. Faire revenir <b>3 min / 120 °C / vitesse 1</b>.",
-      "Ajouter le bœuf haché. Cuire <b>5 min / 120 °C / sens inverse / vitesse 1</b>.",
-      "Ajouter le coulis de tomate, le concentré, l'origan, le sucre, le sel et le poivre. Mijoter <b>20 min / 100 °C / sens inverse / vitesse 1</b>, sans le gobelet et avec le panier de cuisson posé sur le couvercle pour que la sauce réduise sans éclabousser.",
-      "Effilocher la chair de la courge à la fourchette dans les demi-courges, mélanger avec la sauce, parsemer de mozzarella et de parmesan et gratiner 8 à 10 minutes sous le grill."
     ]
   },
+
   {
     "id": "static-102",
     "titre": "Courgettes farcies",
