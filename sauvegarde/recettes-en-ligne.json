@@ -5315,6 +5315,68 @@
   ]
  },
  {
+  "id": "K4ezw1gw9cfLLd2IBbSq",
+  "cat": "plat",
+  "createdAt": "2026-12-01T11:33:28.043Z",
+  "etapes": [
+   "Préchauffer le four à 200°C.",
+   "Dans un plat allant au four, placer la feta au centre.",
+   "Laver et couper les tomates cerises en deux, puis les disposer autour de la feta.",
+   "Éplucher et émincer finement l'échalote, puis la répartir sur les tomates et la feta.",
+   "Saupoudrer les tomates et la feta avec les herbes de Provence et arroser d'huile d'olive.",
+   "Faire griller les gnocchis dans une poêle avec un peu d'huile jusqu'à ce qu'ils soient dorés.",
+   "Enfourner le plat pendant environ 20 minutes, jusqu'à ce que la feta soit légèrement dorée.",
+   "Servir les gnocchis grillés avec la feta rôtie et les tomates."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "feta",
+    "texte": "1 feta",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "tomates cerises",
+    "texte": "200 g de tomates cerises",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "gnocchis maison (voir recette gnocchis maison)",
+    "texte": "200 g de gnocchis maison (voir recette gnocchis maison)",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "échalote",
+    "texte": "1 échalote",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "herbes de Provence",
+    "texte": "herbes de Provence",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Pas besoin du Monsieur Cuisine pour cette recette : la feta rôtit au four et les gnocchis se poêlent, suivre la version classique."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "2",
+  "photo": "photos/site/en-ligne/K4ezw1gw9cfLLd2IBbSq-e3297dc8.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "plate",
+  "replacesStaticId": "static-184",
+  "temps": "35 min",
+  "titre": "Gnocchis poêlés à la feta rôtie et tomates cerises",
+  "updatedAt": "2026-12-01T11:33:28.043Z"
+ },
+ {
   "id": "KC2CgC5l5FJTYoGfZ626",
   "cat": "plat",
   "createdAt": "2026-11-28T09:11:37.833Z",
