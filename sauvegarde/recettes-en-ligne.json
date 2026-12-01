@@ -3304,6 +3304,193 @@
   "updatedAt": "2026-11-27T15:08:29.667Z"
  },
  {
+  "id": "eXp6JVdJs23A8ur4uuB2",
+  "cat": "dessert",
+  "createdAt": "2026-12-01T11:35:08.664Z",
+  "etapes": [
+   "Préchauffer le four à 180°C et chemiser un moule carré de papier cuisson.",
+   "Faire fondre le beurre et le chocolat noir ensemble au bain-marie ou au micro-ondes.",
+   "Ajouter le sucre au mélange fondu et bien mélanger.",
+   "Incorporer les œufs un à un, puis ajouter la farine et mélanger jusqu'à obtenir une pâte homogène.",
+   "Ajouter les pépites de chocolat et mélanger délicatement.",
+   "Verser la préparation dans le moule et lisser la surface.",
+   "Enfourner 22 à 25 minutes : le centre doit rester légèrement fondant, façon brownie-cookie.",
+   "Laisser refroidir au moins 15 minutes dans le moule avant de découper en carrés."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "farine",
+    "texte": "150 g de farine",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "sucre",
+    "texte": "200 g de sucre",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "beurre",
+    "texte": "100 g de beurre",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "chocolat noir",
+    "texte": "150 g de chocolat noir",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "œufs",
+    "texte": "2 œufs",
+    "unite": null,
+    "valeur": 2
+   },
+   {
+    "reste": "pépites de chocolat",
+    "texte": "100 g de pépites de chocolat",
+    "unite": "g",
+    "valeur": 100
+   }
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": 6,
+  "photo": "photos/enattente.png",
+  "presentation": "free",
+  "replacesStaticId": "static-47",
+  "temps": "40 min",
+  "titre": "Brookies au chocolat",
+  "updatedAt": "2026-12-01T11:35:08.664Z",
+  "variantes": [
+   {
+    "etapes": [
+     "Préchauffer le four à 180°C et chemiser un moule carré de papier cuisson.",
+     "Faire fondre le beurre et le chocolat noir ensemble au bain-marie ou au micro-ondes.",
+     "Ajouter le sucre au mélange fondu et bien mélanger.",
+     "Incorporer les œufs un à un, puis ajouter la farine et mélanger jusqu'à obtenir une pâte homogène.",
+     "Ajouter les pépites de chocolat et mélanger délicatement.",
+     "Verser la préparation dans le moule et lisser la surface.",
+     "Enfourner 22 à 25 minutes : le centre doit rester légèrement fondant, façon brownie-cookie.",
+     "Laisser refroidir au moins 15 minutes dans le moule avant de découper en carrés."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "farine",
+      "texte": "150 g de farine",
+      "unite": "g",
+      "valeur": 150
+     },
+     {
+      "reste": "sucre",
+      "texte": "200 g de sucre",
+      "unite": "g",
+      "valeur": 200
+     },
+     {
+      "reste": "beurre",
+      "texte": "100 g de beurre",
+      "unite": "g",
+      "valeur": 100
+     },
+     {
+      "reste": "chocolat noir",
+      "texte": "150 g de chocolat noir",
+      "unite": "g",
+      "valeur": 150
+     },
+     {
+      "reste": "œufs",
+      "texte": "2 œufs",
+      "unite": null,
+      "valeur": 2
+     },
+     {
+      "reste": "pépites de chocolat",
+      "texte": "100 g de pépites de chocolat",
+      "unite": "g",
+      "valeur": 100
+     }
+    ],
+    "mc": [
+     "Préchauffer le four à 180 °C et chemiser un moule carré.",
+     "Mettre le chocolat noir dans le bol, hacher <b>10 s / vitesse 7</b>. Ajouter le beurre et faire fondre <b>3 min / 50 °C / vitesse 2</b>.",
+     "Ajouter le sucre et les œufs, mélanger <b>20 s / vitesse 4</b>. Ajouter la farine, mélanger <b>15 s / vitesse 4</b>.",
+     "Ajouter les pépites, mélanger <b>10 s / sens inverse / vitesse 2</b>.",
+     "Cuire 22 à 25 minutes et laisser refroidir 15 minutes avant de couper."
+    ],
+    "nom": "Aux pépites de chocolat",
+    "personnes": 6,
+    "photo": "photos/site/en-ligne/eXp6JVdJs23A8ur4uuB2-v0-efd0aec0.png",
+    "photoDetouree": true,
+    "temps": "40 min"
+   },
+   {
+    "etapes": [
+     "Préchauffez votre four à 180°C.",
+     "Dans un saladier, faites fondre le beurre et le chocolat noir ensemble.",
+     "Ajoutez le sucre et mélangez bien jusqu'à obtenir une consistance lisse.",
+     "Incorporez les œufs un à un, puis ajoutez la farine et mélangez jusqu'à ce que la pâte soit homogène.",
+     "Ajoutez les cacahuètes hachées et mélangez délicatement.",
+     "Versez la préparation dans un moule et enfournez pendant 25 minutes."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "farine",
+      "texte": "150 g de farine",
+      "unite": "g",
+      "valeur": 150
+     },
+     {
+      "reste": "sucre",
+      "texte": "200 g de sucre",
+      "unite": "g",
+      "valeur": 200
+     },
+     {
+      "reste": "beurre",
+      "texte": "100 g de beurre",
+      "unite": "g",
+      "valeur": 100
+     },
+     {
+      "reste": "œufs",
+      "texte": "2 œufs",
+      "unite": null,
+      "valeur": 2
+     },
+     {
+      "reste": "cacahuètes",
+      "texte": "100 g de cacahuètes",
+      "unite": "g",
+      "valeur": 100
+     },
+     {
+      "reste": "chocolat noir",
+      "texte": "150 g de chocolat noir",
+      "unite": "g",
+      "valeur": 150
+     }
+    ],
+    "mc": [
+     "Préchauffer le four à 180 °C.",
+     "Mettre les cacahuètes dans le bol, concasser <b>3 s / vitesse 5</b>. Réserver.",
+     "Mettre le chocolat dans le bol, hacher <b>10 s / vitesse 7</b>, ajouter le beurre et faire fondre <b>3 min / 50 °C / vitesse 2</b>.",
+     "Ajouter le sucre et les œufs, mélanger <b>20 s / vitesse 4</b>, puis la farine, <b>15 s / vitesse 4</b>.",
+     "Ajouter les cacahuètes, mélanger <b>10 s / sens inverse / vitesse 2</b>. Cuire 25 minutes."
+    ],
+    "nom": "Aux cacahuètes",
+    "personnes": "6",
+    "temps": "40 min"
+   }
+  ]
+ },
+ {
   "id": "fO8Hh1xbU6RmTXhfxrU6",
   "cat": "dessert",
   "createdAt": "2026-11-28T08:02:06.894Z",
@@ -6136,6 +6323,77 @@
   "temps": "5 min",
   "titre": "Blue Hawaiian",
   "updatedAt": "2026-11-28T09:14:00.503Z"
+ },
+ {
+  "id": "lgvNm4ffmc8gG1kzHKGn",
+  "cat": "dessert",
+  "createdAt": "2026-12-01T11:34:39.959Z",
+  "etapes": [
+   "Couper les fruits en morceaux et les enfiler sur les piques en alternant les couleurs.",
+   "Faire fondre le chocolat avec le lait au micro-ondes par tranches de 30 secondes.",
+   "Napper les brochettes de chocolat ou servir le chocolat à part pour tremper."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "banane",
+    "texte": "1 banane",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "fraises",
+    "texte": "250 g de fraises",
+    "unite": "g",
+    "valeur": 250
+   },
+   {
+    "reste": "kiwi",
+    "texte": "1 kiwi",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "pomme",
+    "texte": "1 pomme",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "chocolat au lait",
+    "texte": "100 g de chocolat au lait",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "lait",
+    "texte": "2 c. à soupe de lait",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   {
+    "reste": "piques en bois",
+    "texte": "piques en bois",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre le chocolat en morceaux dans le bol. Hacher <b>10 s / vitesse 7</b>.",
+   "Ajouter le lait et faire fondre <b>3 min / 50 °C / vitesse 2</b>.",
+   "Enfiler les fruits sur les piques et les napper de chocolat (ou le servir à part)."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/lgvNm4ffmc8gG1kzHKGn-90fe0b7b.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-523",
+  "temps": "15 min",
+  "titre": "Brochettes de fruits et chocolat fondu",
+  "updatedAt": "2026-12-01T11:34:39.959Z"
  },
  {
   "id": "LqsJeyh2JQ0ZmeiAtteX",
