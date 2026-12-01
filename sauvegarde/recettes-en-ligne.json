@@ -249,6 +249,135 @@
   "updatedAt": "2026-11-27T15:36:50.780Z"
  },
  {
+  "id": "4JjYONPBMnBghXtfLe8I",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:37:22.972Z",
+  "etapes": [
+   "Dans un grand bol, mélanger la farine, le sel, le sucre et la poudre de lait.",
+   "Dissoudre la levure boulangère dans l'eau tiède et l'ajouter au mélange de farine.",
+   "Incorporer le beurre mou et pétrir la pâte pendant 5 minutes.",
+   "Laisser reposer la pâte pendant 1 heure à température ambiante.",
+   "Faire revenir le poivron rouge coupé en dés et l'ail haché dans l'huile.",
+   "Ajouter le blanc de poulet coupé en morceaux et cuire jusqu'à ce qu'il soit bien doré.",
+   "Assaisonner avec le sel, le poivre et les épices pour poulet.",
+   "Dégazer la pâte, façonner les buns et les garnir de la farce au poulet et de mozzarella maison râpée.",
+   "Laisser reposer les buns pendant 1 heure pour qu'ils gonflent.",
+   "Préchauffer le four à 180°C, badigeonner les buns avec le jaune d'œuf battu avec un peu de lait, puis saupoudrer de graines de sésame.",
+   "Enfourner les buns pendant 20 minutes jusqu'à ce qu'ils soient dorés."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "farine",
+    "texte": "300 g de farine",
+    "unite": "g",
+    "valeur": 300
+   },
+   {
+    "reste": "sel",
+    "texte": "sel",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "sucre",
+    "texte": "sucre",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "poudre de lait",
+    "texte": "2 c. à soupe de poudre de lait",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   {
+    "reste": "eau tiède",
+    "texte": "120 ml d'eau tiède",
+    "unite": "ml",
+    "valeur": 120
+   },
+   {
+    "reste": "levure boulangère fraîche",
+    "texte": "15 g de levure boulangère fraîche",
+    "unite": "g",
+    "valeur": 15
+   },
+   {
+    "reste": "beurre maison mou",
+    "texte": "60 g de beurre maison mou",
+    "unite": "g",
+    "valeur": 60
+   },
+   {
+    "reste": "jaune d'œuf",
+    "texte": "1 jaune d'œuf",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "graines de sésame",
+    "texte": "graines de sésame",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "huile de tournesol",
+    "texte": "huile de tournesol",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "blanc de poulet",
+    "texte": "300 g de blanc de poulet",
+    "unite": "g",
+    "valeur": 300
+   },
+   {
+    "reste": "poivron rouge",
+    "texte": "1 poivron rouge",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "ail",
+    "texte": "2 gousses d'ail",
+    "unite": "gousses",
+    "valeur": 2
+   },
+   {
+    "reste": "épices pour poulet",
+    "texte": "épices pour poulet",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "mozzarella maison râpée",
+    "texte": "150 g de mozzarella maison râpée",
+    "unite": "g",
+    "valeur": 150
+   }
+  ],
+  "mc": [
+   "Mettre l'eau et la levure dans le bol. Chauffer <b>2 min / 37 °C / vitesse 1</b>.",
+   "Ajouter la farine, le sel, le sucre et la poudre de lait. Pétrir <b>2 min / mode pétrin</b>. Ajouter le beurre et pétrir <b>3 min / mode pétrin</b>. Laisser reposer 1 heure.",
+   "Farce : bol propre, mettre l'ail et hacher <b>3 s / vitesse 7</b>. Ajouter un filet d'huile et le poivron en dés, rissoler <b>3 min / 120 °C / vitesse 1</b>.",
+   "Ajouter le poulet en morceaux et les épices, cuire <b>8 min / 120 °C / sens inverse / vitesse 1</b>.",
+   "Façonner les buns, les garnir de farce et de mozzarella, laisser reposer 1 heure, dorer, parsemer de sésame et cuire 20 minutes à 180 °C."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "5",
+  "photo": "photos/site/en-ligne/4JjYONPBMnBghXtfLe8I-f83e9797.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-58",
+  "temps": "50 min (+ 2h de repos)",
+  "titre": "Buns farcis au poulet et mozzarella grillés",
+  "updatedAt": "2026-12-01T11:37:22.972Z"
+ },
+ {
   "id": "5CjLO9rUWeHA1WCb1Hsh",
   "cat": "dessert",
   "createdAt": "2026-11-28T08:31:42.070Z",
@@ -10956,6 +11085,83 @@
   "temps": "15 min",
   "titre": "Couronne de Noël caprese",
   "updatedAt": "2026-11-28T08:20:11.306Z"
+ },
+ {
+  "id": "YJUaND3TIlxfUWDfQBcx",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:37:49.642Z",
+  "etapes": [
+   "Mélanger le skyr, la farine, la levure et une pincée de sel jusqu'à obtenir une boule de pâte.",
+   "Pétrir légèrement pour obtenir une pâte souple.",
+   "La diviser en deux et façonner deux petits pains sur un plan fariné.",
+   "Cuire le bacon dans une poêle bien chaude jusqu'à ce qu'il soit croustillant, puis le réserver sur du papier absorbant.",
+   "Dans la poêle, faire fondre la mozzarella avec la crème pour obtenir une sauce crémeuse.",
+   "Cuire les buns dans une poêle chaude couverte, environ 3 minutes de chaque côté, jusqu'à ce qu'ils soient dorés et cuits.",
+   "Garnir les buns chauds de sauce mozzarella et de bacon, refermer et laisser reposer 1 minute avant de servir."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "farine de blé",
+    "texte": "129 g de farine de blé",
+    "unite": "g",
+    "valeur": 129
+   },
+   {
+    "reste": "skyr",
+    "texte": "120 g de skyr",
+    "unite": "g",
+    "valeur": 120
+   },
+   {
+    "reste": "levure chimique",
+    "texte": "5 g de levure chimique",
+    "unite": "g",
+    "valeur": 5
+   },
+   {
+    "reste": "sel",
+    "texte": "1 pincée de sel",
+    "unite": "pincée",
+    "valeur": 1
+   },
+   {
+    "reste": "bacon",
+    "texte": "150 g de bacon",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "crème 4 %",
+    "texte": "50 g de crème 4 %",
+    "unite": "g",
+    "valeur": 50
+   },
+   {
+    "reste": "mozzarella râpée",
+    "texte": "50 g de mozzarella râpée",
+    "unite": "g",
+    "valeur": 50
+   }
+  ],
+  "mc": [
+   "Mettre la farine, le skyr, la levure et le sel dans le bol. Pétrir <b>1 min / mode pétrin</b>.",
+   "Façonner 2 petits pains sur un plan fariné.",
+   "Cuire le bacon à la poêle bien chaude jusqu'à ce qu'il soit croustillant.",
+   "Mettre la mozzarella et la crème dans le bol. Faire fondre <b>3 min / 70 °C / vitesse 2</b>.",
+   "Cuire les buns 3 minutes par face dans une poêle couverte, puis les garnir de sauce et de bacon."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "2",
+  "photo": "photos/site/en-ligne/YJUaND3TIlxfUWDfQBcx-629809dc.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-59",
+  "temps": "25 min",
+  "titre": "Buns protéinés à la mozzarella et bacon",
+  "updatedAt": "2026-12-01T11:37:49.642Z"
  },
  {
   "id": "yk14jPKg38bGK4iOp3wq",
