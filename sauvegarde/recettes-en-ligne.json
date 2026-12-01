@@ -9089,6 +9089,149 @@
   ]
  },
  {
+  "id": "qkuPskFA3l30K3nVy2dg",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:50:15.119Z",
+  "etapes": [
+   "Faire chauffer la crème sans la faire bouillir et couper le beurre en morceaux.",
+   "Faire fondre le sucre à sec dans une casserole à fond épais, à feu moyen, sans remuer (juste en penchant la casserole).",
+   "Quand le caramel est ambré, retirer du feu et ajouter le beurre en fouettant (attention aux projections).",
+   "Verser la crème chaude petit à petit en fouettant, puis remettre 1 minute sur le feu pour lisser.",
+   "Verser dans un pot : le caramel épaissit en refroidissant. Il se conserve 2 semaines au réfrigérateur."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "sucre",
+    "texte": "200 g de sucre",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "beurre demi-sel",
+    "texte": "100 g de beurre demi-sel",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "crème liquide entière",
+    "texte": "200 ml de crème liquide entière",
+    "unite": "ml",
+    "valeur": 200
+   }
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": 1,
+  "photo": "photos/enattente.png",
+  "presentation": "free",
+  "replacesStaticId": "static-412",
+  "temps": "15 min",
+  "titre": "Caramel au beurre salé",
+  "updatedAt": "2026-12-01T11:50:15.119Z",
+  "variantes": [
+   {
+    "etapes": [
+     "Faire chauffer la crème sans la faire bouillir et couper le beurre en morceaux.",
+     "Faire fondre le sucre à sec dans une casserole à fond épais, à feu moyen, sans remuer (juste en penchant la casserole).",
+     "Quand le caramel est ambré, retirer du feu et ajouter le beurre en fouettant (attention aux projections).",
+     "Verser la crème chaude petit à petit en fouettant, puis remettre 1 minute sur le feu pour lisser.",
+     "Verser dans un pot : le caramel épaissit en refroidissant. Il se conserve 2 semaines au réfrigérateur."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "sucre",
+      "texte": "200 g de sucre",
+      "unite": "g",
+      "valeur": 200
+     },
+     {
+      "reste": "beurre demi-sel",
+      "texte": "100 g de beurre demi-sel",
+      "unite": "g",
+      "valeur": 100
+     },
+     {
+      "reste": "crème liquide entière",
+      "texte": "200 ml de crème liquide entière",
+      "unite": "ml",
+      "valeur": 200
+     }
+    ],
+    "mc": [
+     "Le caramel à sec se fait à la casserole (il dépasse la température du Monsieur Cuisine). Suivre les étapes 2 et 3 de la version classique.",
+     "Pendant ce temps, chauffer la crème dans le bol : <b>3 min / 90 °C / vitesse 1</b>.",
+     "Verser le caramel ambré avec le beurre dans le bol, ajouter la crème chaude et mélanger <b>2 min / 90 °C / vitesse 3</b> jusqu'à une sauce lisse. Verser en pot."
+    ],
+    "nom": "Classique",
+    "personnes": 1,
+    "photo": "photos/site/en-ligne/qkuPskFA3l30K3nVy2dg-v0-5df9b7e3.png",
+    "photoDetouree": true,
+    "portion": "pot",
+    "temps": "15 min"
+   },
+   {
+    "etapes": [
+     "Réaliser un caramel à sec en faisant chauffer le sucre dans une casserole jusqu'à une coloration ambrée remarquable.",
+     "Chauffer la crème liquide séparément jusqu'à ébullition légère.",
+     "Retirer la casserole du feu et verser progressivement la crème chaude sur le caramel en mélangeant avec précaution jusqu'à obtenir une texture lisse.",
+     "Remettre sur feu doux et ajouter le beurre en morceaux, la vanille et la fleur de sel. Mélanger jusqu'à parfaite émulsion.",
+     "Ajouter le chocolat blanc coupé en morceaux et mélanger jusqu'à ce qu'il soit entièrement fondu et lisse.",
+     "Mixer au mixeur plongeant pour obtenir un caramel parfaitement lisse et brillant, puis laisser refroidir légèrement ou placer au frais selon l'usage."
+    ],
+    "fetes": [],
+    "ingredients": [
+     {
+      "reste": "sucre blanc",
+      "texte": "490 g de sucre blanc",
+      "unite": "g",
+      "valeur": 490
+     },
+     {
+      "reste": "beurre doux",
+      "texte": "350 g de beurre doux",
+      "unite": "g",
+      "valeur": 350
+     },
+     {
+      "reste": "crème liquide",
+      "texte": "385 g de crème liquide",
+      "unite": "g",
+      "valeur": 385
+     },
+     {
+      "reste": "chocolat blanc",
+      "texte": "175 g de chocolat blanc",
+      "unite": "g",
+      "valeur": 175
+     },
+     {
+      "reste": "fleur de sel",
+      "texte": "10,5 g de fleur de sel",
+      "unite": "g",
+      "valeur": 10.5
+     },
+     {
+      "reste": "vanille en poudre",
+      "texte": "1 g de vanille en poudre",
+      "unite": "g",
+      "valeur": 1
+     }
+    ],
+    "mc": [
+     "Faire le caramel à sec à la casserole (il dépasse la température du Monsieur Cuisine).",
+     "Pendant ce temps, mettre la crème dans le bol et chauffer <b>4 min / 90 °C / vitesse 1</b>.",
+     "Verser le caramel dans le bol avec la crème chaude, ajouter le beurre, la vanille et la fleur de sel. Mélanger <b>3 min / 90 °C / vitesse 3</b>.",
+     "Ajouter le chocolat blanc en morceaux et mélanger <b>1 min / vitesse 3</b> jusqu'à ce qu'il soit fondu. Mettre en pots."
+    ],
+    "nom": "Au chocolat blanc et fleur de sel",
+    "personnes": "6",
+    "temps": "30 min"
+   }
+  ]
+ },
+ {
   "id": "QMgNisH4AJItUWfdj62m",
   "cat": "dessert",
   "createdAt": "2026-11-28T08:10:42.252Z",
