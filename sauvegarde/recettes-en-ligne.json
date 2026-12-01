@@ -10384,6 +10384,74 @@
   "updatedAt": "2026-11-28T08:35:46.503Z"
  },
  {
+  "id": "TVSHZiaNCeL3aXcsA3sa",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:52:08.377Z",
+  "etapes": [
+   "Tous les ingrédients doivent être à température ambiante.",
+   "Mélanger le jaune d'œuf, le sel, le poivre, la moutarde et le vinaigre.",
+   "Fouetter en versant peu à peu l'huile en filet très fin.",
+   "La mayonnaise doit peu à peu épaissir.",
+   "On peut y ajouter des herbes ou du citron pour la parfumer."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "jaune d'œuf",
+    "texte": "1 jaune d'œuf",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "moutarde de Dijon",
+    "texte": "1 c. à soupe de moutarde de Dijon",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "huile neutre",
+    "texte": "10 cl d'huile neutre",
+    "unite": "cl",
+    "valeur": 10
+   },
+   {
+    "reste": "sel",
+    "texte": "sel",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "poivre",
+    "texte": "poivre",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "vinaigre",
+    "texte": "1 c. à café de vinaigre",
+    "unite": "c. à café",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Tous les ingrédients doivent être à température ambiante.",
+   "Insérer le fouet. Mettre le jaune, la moutarde, le vinaigre, sel et poivre dans le bol.",
+   "Mélanger <b>3 min / vitesse 4</b> en versant l'huile en filet très fin sur le couvercle (elle s'écoule doucement par l'ouverture).",
+   "La mayonnaise est prise quand elle est épaisse ; ajouter herbes ou citron selon le goût."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/TVSHZiaNCeL3aXcsA3sa-839fa95c.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "bowl",
+  "replacesStaticId": "static-218",
+  "temps": "10 min",
+  "titre": "Mayonnaise maison à la moutarde",
+  "updatedAt": "2026-12-01T11:52:08.377Z"
+ },
+ {
   "id": "U8y3g1xbrlusAAq6WUGr",
   "cat": "dessert",
   "createdAt": "2026-11-28T08:28:30.722Z",
