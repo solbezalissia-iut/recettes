@@ -4043,6 +4043,71 @@
   ]
  },
  {
+  "id": "FD3qPFiQuhNDVFDqtkod",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:55:06.211Z",
+  "etapes": [
+   "Verser la crème fraîche et le lait dans une casserole sur feu doux.",
+   "Ajouter la moutarde et bien mélanger au fouet à main, puis verser le jus de citron tout en continuant à fouetter le mélange.",
+   "Poivrer et saler à votre convenance.",
+   "Faire cuire à feu très doux et à couvert pendant 15 min."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "sel",
+    "texte": "sel",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "poivre",
+    "texte": "poivre",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "jus d'un demi-citron",
+    "texte": "jus d'un demi-citron",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "moutarde",
+    "texte": "2 c. à soupe de moutarde",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   {
+    "reste": "crème fraîche épaisse",
+    "texte": "20 cl de crème fraîche épaisse",
+    "unite": "cl",
+    "valeur": 20
+   },
+   {
+    "reste": "lait entier",
+    "texte": "10 cl de lait entier",
+    "unite": "cl",
+    "valeur": 10
+   }
+  ],
+  "mc": [
+   "Mettre la crème, le lait et la moutarde dans le bol. Chauffer <b>4 min / 80 °C / vitesse 3</b>.",
+   "Ajouter le jus de citron, sel et poivre, mélanger <b>10 s / vitesse 3</b>."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/FD3qPFiQuhNDVFDqtkod-c1c8a4bb.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "bowl",
+  "replacesStaticId": "static-334",
+  "temps": "20 min",
+  "titre": "Sauce moutarde crémeuse",
+  "updatedAt": "2026-12-01T11:55:06.211Z"
+ },
+ {
   "id": "fdAlANZjtYNKY2HHW8uG",
   "cat": "apero",
   "createdAt": "2026-12-01T11:45:02.574Z",
