@@ -11336,6 +11336,105 @@
   "updatedAt": "2026-10-11T10:37:20.869Z"
  },
  {
+  "id": "VQLjvWLsgqOfN5RdqsEU",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:54:39.256Z",
+  "etapes": [
+   "Hacher finement l’oignon, la carotte, le céleri et l’ail.",
+   "Les faire revenir 5 minutes dans l’huile d’olive à feu moyen.",
+   "Ajouter la viande et la faire dorer en l’émiettant.",
+   "Déglacer avec le vin rouge et laisser évaporer 2 minutes.",
+   "Ajouter les tomates, le concentré, l’origan, du sel et du poivre.",
+   "Couvrir partiellement et laisser mijoter à feu doux au moins 1 heure en remuant de temps en temps. Plus elle mijote, meilleure elle est."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "bœuf haché",
+    "texte": "500 g de bœuf haché",
+    "unite": "g",
+    "valeur": 500
+   },
+   {
+    "reste": "oignon",
+    "texte": "1 oignon",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "carotte",
+    "texte": "1 carotte",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "branche de céleri",
+    "texte": "1 branche de céleri",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "ail",
+    "texte": "2 gousses d'ail",
+    "unite": "gousses",
+    "valeur": 2
+   },
+   {
+    "reste": "tomates concassées",
+    "texte": "800 g de tomates concassées",
+    "unite": "g",
+    "valeur": 800
+   },
+   {
+    "reste": "concentré de tomate",
+    "texte": "2 c. à soupe de concentré de tomate",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   {
+    "reste": "vin rouge (facultatif)",
+    "texte": "100 ml de vin rouge (facultatif)",
+    "unite": "ml",
+    "valeur": 100
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "2 c. à soupe d'huile d'olive",
+    "unite": "c. à soupe",
+    "valeur": 2
+   },
+   {
+    "reste": "origan",
+    "texte": "1 c. à café d'origan",
+    "unite": "c. à café",
+    "valeur": 1
+   },
+   {
+    "reste": "sel, poivre",
+    "texte": "sel, poivre",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre l'oignon, la carotte, le céleri et l'ail dans le bol. Hacher <b>5 s / vitesse 5</b>.",
+   "Ajouter l'huile, rissoler <b>5 min / 120 °C / vitesse 1</b>.",
+   "Ajouter la viande, cuire <b>5 min / 120 °C / sens inverse / vitesse 1</b>. Ajouter le vin, <b>2 min / 120 °C / sens inverse / vitesse 1</b>.",
+   "Ajouter les tomates, le concentré et les assaisonnements. Cuire <b>45 min / 98 °C / sens inverse / vitesse 1</b>, sans le gobelet (panier posé sur le couvercle)."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "6",
+  "photo": "photos/site/en-ligne/VQLjvWLsgqOfN5RdqsEU-13001e76.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "bowl",
+  "replacesStaticId": "static-409",
+  "temps": "1 h 30",
+  "titre": "Sauce bolognaise",
+  "updatedAt": "2026-12-01T11:54:39.256Z"
+ },
+ {
   "id": "vRIBbjFLVCslIXmtMsru",
   "cat": "dessert",
   "createdAt": "2026-11-28T08:21:19.796Z",
