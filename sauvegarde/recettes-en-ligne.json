@@ -1,5 +1,47 @@
 [
  {
+  "id": "05WrsOWciO4r6BuTyBCb",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:41:20.155Z",
+  "etapes": [
+   "Préchauffer le four à 180°C et préparer une plaque recouverte de papier cuisson.",
+   "Couper le fromage de chèvre bien froid en tranches fines et régulières à l'aide d'un couteau tranchant.",
+   "Disposer les tranches sur la plaque sans qu'elles se touchent.",
+   "Saupoudrer légèrement de paprika.",
+   "Enfourner 8 à 10 minutes, jusqu'à ce que les chips soient dorées et croustillantes sur les bords.",
+   "Laisser refroidir quelques minutes sur la plaque avant de les décoller délicatement : elles durcissent en refroidissant."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "bûche de fromage de chèvre bien froide",
+    "texte": "1 bûche de fromage de chèvre bien froide",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "paprika",
+    "texte": "1 c. à café de paprika",
+    "unite": "c. à café",
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Pas besoin du Monsieur Cuisine pour cette recette : suivre la version classique (cuisson au four)."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/05WrsOWciO4r6BuTyBCb-0fcc7c7b.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "plate",
+  "replacesStaticId": "static-76",
+  "temps": "20 min",
+  "titre": "Chips de chèvre au four",
+  "updatedAt": "2026-12-01T11:41:20.155Z"
+ },
+ {
   "id": "06nH6cC0dDnQGpvjJJHR",
   "cat": "boisson",
   "createdAt": "2026-11-28T09:07:34.926Z",
