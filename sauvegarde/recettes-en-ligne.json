@@ -5680,6 +5680,77 @@
   "updatedAt": "2026-11-28T08:38:31.747Z"
  },
  {
+  "id": "iJR59KRuYm6oJgHdI7Xw",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:48:39.254Z",
+  "etapes": [
+   "Ciseler finement l’échalote et les herbes, écraser l’ail.",
+   "Mélanger avec le fromage blanc et le jus de citron. Saler et poivrer.",
+   "Réserver 30 minutes au frais et servir avec des bâtonnets de carottes, concombre, poivron et radis."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "fromage blanc",
+    "texte": "300 g de fromage blanc",
+    "unite": "g",
+    "valeur": 300
+   },
+   {
+    "reste": "échalote",
+    "texte": "1 échalote",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "ail",
+    "texte": "1 gousse d'ail",
+    "unite": "gousse",
+    "valeur": 1
+   },
+   {
+    "reste": "ciboulette, persil, aneth",
+    "texte": "ciboulette, persil, aneth",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "jus de citron",
+    "texte": "1 c. à soupe de jus de citron",
+    "unite": "c. à soupe",
+    "valeur": 1
+   },
+   {
+    "reste": "sel, poivre",
+    "texte": "sel, poivre",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "bâtonnets de légumes crus pour servir",
+    "texte": "bâtonnets de légumes crus pour servir",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre l'échalote, l'ail et les herbes dans le bol. Hacher <b>5 s / vitesse 7</b>.",
+   "Ajouter le fromage blanc, le jus de citron, sel et poivre. Mélanger <b>15 s / vitesse 3</b>.",
+   "Réserver 30 minutes au frais et servir avec des bâtonnets de légumes."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "6",
+  "photo": "photos/site/en-ligne/iJR59KRuYm6oJgHdI7Xw-6970309f.jpg",
+  "photoDetouree": false,
+  "portion": "",
+  "presentation": "bowl",
+  "replacesStaticId": "static-545",
+  "temps": "10 min",
+  "titre": "Dip fromage blanc aux herbes",
+  "updatedAt": "2026-12-01T11:48:39.254Z"
+ },
+ {
   "id": "J56h7yZinCWN6a4XzXEI",
   "cat": "dessert",
   "createdAt": "2026-11-28T10:06:16.303Z",
