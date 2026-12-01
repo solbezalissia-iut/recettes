@@ -3334,6 +3334,91 @@
   "updatedAt": "2026-11-28T08:27:52.838Z"
  },
  {
+  "id": "e50OxWa6H300nlvWjw5Z",
+  "cat": "apero",
+  "createdAt": "2026-12-01T11:38:38.092Z",
+  "etapes": [
+   "Préchauffer le four à 180 °C et beurrer un moule à cake.",
+   "Fouetter les œufs avec la farine et la levure, puis ajouter l’huile et le lait tiède petit à petit.",
+   "Incorporer le gruyère, le jambon et les olives coupées en rondelles. Saler peu (olives et jambon sont salés), poivrer.",
+   "Verser dans le moule et cuire 45 minutes, jusqu’à ce que la lame d’un couteau ressorte sèche."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "œufs",
+    "texte": "3 œufs",
+    "unite": null,
+    "valeur": 3
+   },
+   {
+    "reste": "farine",
+    "texte": "150 g de farine",
+    "unite": "g",
+    "valeur": 150
+   },
+   {
+    "reste": "levure chimique",
+    "texte": "1 sachet de levure chimique",
+    "unite": "sachet",
+    "valeur": 1
+   },
+   {
+    "reste": "huile",
+    "texte": "100 ml d'huile",
+    "unite": "ml",
+    "valeur": 100
+   },
+   {
+    "reste": "lait",
+    "texte": "125 ml de lait",
+    "unite": "ml",
+    "valeur": 125
+   },
+   {
+    "reste": "gruyère râpé",
+    "texte": "100 g de gruyère râpé",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "dés de jambon",
+    "texte": "200 g de dés de jambon",
+    "unite": "g",
+    "valeur": 200
+   },
+   {
+    "reste": "olives vertes dénoyautées",
+    "texte": "100 g d'olives vertes dénoyautées",
+    "unite": "g",
+    "valeur": 100
+   },
+   {
+    "reste": "sel, poivre",
+    "texte": "sel, poivre",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Préchauffer le four à 180 °C. Mettre le gruyère en morceaux dans le bol et râper <b>8 s / vitesse 6</b> (s'il n'est pas déjà râpé). Réserver.",
+   "Mettre les œufs, la farine, la levure, l'huile, le lait, sel et poivre dans le bol. Mélanger <b>20 s / vitesse 4</b>.",
+   "Ajouter le gruyère, le jambon et les olives en rondelles. Mélanger <b>15 s / sens inverse / vitesse 2</b>.",
+   "Cuire 45 minutes dans un moule à cake beurré."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "8",
+  "photo": "photos/site/en-ligne/e50OxWa6H300nlvWjw5Z-195ccdbf.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-432",
+  "temps": "1 h",
+  "titre": "Cake salé jambon-olives",
+  "updatedAt": "2026-12-01T11:38:38.092Z"
+ },
+ {
   "id": "E6AwrnRNbuEHkPyFpSiE",
   "cat": "apero",
   "createdAt": "2026-11-27T14:28:30.948Z",
