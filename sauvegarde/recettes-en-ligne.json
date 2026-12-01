@@ -8412,11 +8412,11 @@
   "ownerName": "Alissia Solbez",
   "personnes": 2,
   "photo": "photos/enattente.png",
-  "presentation": "plate",
+  "presentation": "bowl",
   "replacesStaticId": "static-79",
   "temps": "35 min",
   "titre": "Chips de pommes de terre maison",
-  "updatedAt": "2026-12-01T11:42:05.695Z",
+  "updatedAt": "2026-12-01T11:43:01.509Z",
   "variantes": [
    {
     "etapes": [
@@ -8465,8 +8465,8 @@
     ],
     "nom": "Épicées au four",
     "personnes": 2,
-    "photo": "photos/site/en-ligne/QfMWc3woReCiyYbCqGMe-v0-f540d4b5.png",
-    "photoDetouree": true,
+    "photo": "photos/site/en-ligne/QfMWc3woReCiyYbCqGMe-v0-533b957b.jpg",
+    "photoDetouree": false,
     "temps": "35 min"
    },
    {
