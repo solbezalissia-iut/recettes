@@ -7676,6 +7676,84 @@
   "updatedAt": "2026-11-28T08:34:53.991Z"
  },
  {
+  "id": "MvCKfW45O9Xdj7NhC4Oj",
+  "cat": "sauce",
+  "createdAt": "2026-12-01T11:53:08.609Z",
+  "etapes": [
+   "Dans une petite casserole, faire confire les gousses d’ail épluchées dans l’huile d’olive avec le romarin, à feu moyen, jusqu’à ce qu’elles brunissent légèrement.",
+   "Retirer du feu et laisser refroidir.",
+   "Égoutter l’ail (garder l’huile parfumée pour une autre recette) et le placer dans un bol étroit avec le jus de citron et quelques brins de persil.",
+   "Ajouter le lait, la moutarde, saler et mixer avec un mixeur plongeant jusqu'à obtenir une sauce lisse.",
+   "Utiliser immédiatement sur du pain grillé avec du caprice des dieux fondu, ou conserver au frais."
+  ],
+  "fetes": [],
+  "ingredients": [
+   {
+    "reste": "têtes d'ail (35-40 gousses)",
+    "texte": "3 têtes d'ail (35-40 gousses)",
+    "unite": null,
+    "valeur": 3
+   },
+   {
+    "reste": "huile d'olive",
+    "texte": "1 verre d'huile d'olive",
+    "unite": "verre",
+    "valeur": 1
+   },
+   {
+    "reste": "romarin frais",
+    "texte": "romarin frais",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "lait entier",
+    "texte": "50 ml de lait entier",
+    "unite": "ml",
+    "valeur": 50
+   },
+   {
+    "reste": "moutarde",
+    "texte": "2 g de moutarde",
+    "unite": "g",
+    "valeur": 2
+   },
+   {
+    "reste": "jus d'un quart de citron",
+    "texte": "jus d'un quart de citron",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "persil frais",
+    "texte": "persil frais",
+    "unite": null,
+    "valeur": 1
+   },
+   {
+    "reste": "sel",
+    "texte": "sel",
+    "unite": null,
+    "valeur": 1
+   }
+  ],
+  "mc": [
+   "Mettre les gousses d'ail épluchées, l'huile et le romarin dans le bol. Confire <b>20 min / 100 °C / vitesse 1</b> (l'ail confit sans brunir ; pour une note dorée, finir 5 minutes à la casserole). Laisser refroidir et retirer le romarin.",
+   "Ajouter le lait, la moutarde, le citron, le persil et le sel. Mixer <b>30 s / vitesse 8</b> jusqu'à une sauce lisse et émulsionnée."
+  ],
+  "ownerId": "L7Zsvmp5knQDD6O3g6hT9cGBtgW2",
+  "ownerName": "Alissia Solbez",
+  "personnes": "4",
+  "photo": "photos/site/en-ligne/MvCKfW45O9Xdj7NhC4Oj-76b8a33e.png",
+  "photoDetouree": true,
+  "portion": "",
+  "presentation": "free",
+  "replacesStaticId": "static-332",
+  "temps": "15 min",
+  "titre": "Sauce ail citron dorée",
+  "updatedAt": "2026-12-01T11:53:08.609Z"
+ },
+ {
   "id": "MxPruyYUY2KSdhmcRqIM",
   "cat": "entree",
   "createdAt": "2026-11-27T14:31:36.942Z",
